@@ -1,11 +1,12 @@
 import { useState } from "react";
-import styles from "../Newsletter/NewsletterSection.module.css"
+import type { ChangeEvent, SyntheticEvent } from "react";
+import styles from "../Newsletter/NewsletterSection.module.css";
 
 function NewsletterSection() {
   const [email, setEmail] = useState("");
   const [captchaAnswer, setCaptchaAnswer] = useState("");
 
-  const handleSubmit = (e) => {
+  const handleSubmit = (e: SyntheticEvent) => {
     e.preventDefault();
     if (parseInt(captchaAnswer) !== 13) {
       alert("La respuesta de la verificación matemática es incorrecta.");
@@ -29,7 +30,7 @@ function NewsletterSection() {
             type="email"
             placeholder="Tu correo electronico"
             value={email}
-            onChange={(e) => setEmail(e.target.value)}
+            onChange={(e: ChangeEvent<HTMLInputElement>) => setEmail(e.target.value)}
             className={styles.emailInput}
             required
           />
@@ -41,7 +42,7 @@ function NewsletterSection() {
                 type="text"
                 placeholder="?"
                 value={captchaAnswer}
-                onChange={(e) => setCaptchaAnswer(e.target.value)}
+                onChange={(e: ChangeEvent<HTMLInputElement>) => setCaptchaAnswer(e.target.value)}
                 className={styles.captchaInput}
                 maxLength={2}
                 required
@@ -58,4 +59,4 @@ function NewsletterSection() {
   );
 }
 
-export default NewsletterSection
+export default NewsletterSection;

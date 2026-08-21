@@ -5,13 +5,14 @@ import { Link } from "react-router-dom";
 import { allProducts } from "../../data/ProductsData"; 
 
 function TopSales() {
-  const carouselRef = useRef(null);
+  // 1. Especificamos que la ref es para un div HTML
+  const carouselRef = useRef<HTMLDivElement>(null);
   const bestSellersData = allProducts.slice(0, 6); 
 
-  const scrollCarousel = (direction) => {
+  // 2. Definimos que 'direction' solo puede ser 'left' o 'right'
+  const scrollCarousel = (direction: "left" | "right") => {
     if (carouselRef.current) {
       const container = carouselRef.current;
-      // Ancho de la tarjeta (260px) + el gap (24px equivalentes a 1.5rem)
       const cardWidth = 260 + 24; 
       
       container.scrollBy({
@@ -42,7 +43,9 @@ function TopSales() {
                 <img src={prod.image} alt={prod.name} className={styles.productCardImg} />
               </div>
               <div className={styles.productInfo}>
-                <p className={styles.productCategories}>{prod.brand.toUpperCase()} · {prod.category.toUpperCase()}</p>
+                <p className={styles.productCategories}>
+                  {prod.brand.toUpperCase()} · {prod.category.toUpperCase()}
+                </p>
                 <h3 className={styles.productName}>{prod.name}</h3>
                 <span className={styles.productPrice}>{prod.price}</span>
               </div>
