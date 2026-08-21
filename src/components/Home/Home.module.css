@@ -1,0 +1,141 @@
+.carouselContainer {
+  position: relative;
+  width: 100%;
+  max-width: 100%;
+  margin: 0;
+  padding: 0;
+  font-family: 'Poppins', sans-serif;
+  overflow: hidden; /* Necesario para que el efecto de zoom no desborde */
+}
+
+/* Configuración de las diapositivas para el efecto fade */
+.slide {
+  position: absolute; /* Las apila una sobre otra para la transición */
+  top: 0;
+  left: 0;
+  width: 100%;
+  opacity: 0; 
+  visibility: hidden; 
+  transition: opacity 0.8s ease-in-out; /* Velocidad del desvanecimiento */
+  background-color: #000;
+  z-index: 1;
+}
+
+.slide.active {
+  opacity: 1; 
+  visibility: visible;
+  position: relative; /* La activa determina el tamaño del contenedor */
+  z-index: 2;
+}
+
+/* La imagen con efecto de zoom sutil */
+.productImage {
+  width: 100%;
+  height: 520px;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+  transition: transform 0.8s ease-out;
+  transform: scale(1.03); /* Empieza un poco grande */
+}
+
+.slide.active .productImage {
+  transform: scale(1); /* Termina en su tamaño real */
+}
+
+/* Botón flotando dentro de la imagen */
+.buyButton {
+  position: absolute;
+  bottom: 12%;
+  left: 6%;
+  background-color: rgba(255, 255, 255, 0.25);
+  color: #ffffff;
+  border: 1.5px solid rgba(255, 255, 255, 0.7);
+  padding: 0.75rem 2.2rem;
+  border-radius: 50px;
+  font-size: 0.95rem;
+  font-weight: 700;
+  text-decoration: none;
+  letter-spacing: 0.1em;
+  backdrop-filter: blur(5px);
+  transition: all 0.3s ease;
+  white-space: nowrap;
+  z-index: 5;
+}
+
+.buyButton:hover {
+  background-color: #ffffff;
+  color: #831843;
+  transform: translateY(-3px);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
+}
+
+/* Flechas de navegación */
+.arrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(255, 255, 255, 0.3);
+  border: none;
+  color: #ffffff;
+  font-size: 0.9rem;
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: 50%;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10;
+  backdrop-filter: blur(4px);
+  transition: background 0.2s, transform 0.2s;
+}
+
+.arrow:hover {
+  background: rgba(255, 255, 255, 0.6);
+  color: #000000;
+  transform: translateY(-50%) scale(1.1);
+}
+
+.prev { left: 2rem; }
+.next { right: 2rem; }
+
+/* Contador de páginas */
+.slideCounter {
+  position: absolute;
+  bottom: 1.5rem;
+  left: 2.5rem;
+  background: rgba(0, 0, 0, 0.35);
+  color: #ffffff;
+  padding: 0.2rem 0.7rem;
+  border-radius: 20px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  z-index: 10;
+  letter-spacing: 0.05em;
+  backdrop-filter: blur(4px);
+}
+
+/* --- RESPONSIVO PARA MÓVILES --- */
+@media (max-width: 768px) {
+  .productImage {
+    height: 280px;
+  }
+
+  .buyButton {
+    padding: 0.5rem 1.4rem;
+    font-size: 0.75rem;
+    bottom: 12%;
+    left: 8%;
+  }
+
+  .arrow {
+    display: none; 
+  }
+
+  .slideCounter {
+    left: 1rem;
+    bottom: 1rem;
+    font-size: 0.65rem;
+  }
+}

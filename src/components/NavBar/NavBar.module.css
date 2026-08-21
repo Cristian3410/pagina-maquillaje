@@ -1,0 +1,194 @@
+* {
+    box-sizing: border-box;
+}
+
+.header {
+  width: 100%;
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  background-color: #ffb6c1;
+  font-family: 'Poppins', sans-serif;
+}
+
+.topBar {
+  background-color: #ffffff;
+  color: #ff3366;
+  font-size: 0.85rem;
+  padding: 0.5rem 1rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-align: center;
+  border-bottom: 1px solid #fce4ec;
+}
+
+.topBarText {
+  display: flex;
+  align-items: center;
+}
+
+.mainNavContainer {
+  width: 100%;
+  padding: 0 2rem;
+}
+
+.navContent {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 5rem;
+}
+                
+.logo {
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+}
+
+.imgLogo {
+  height: 80px; 
+  width: auto;         
+  object-fit: contain;   
+  display: block;
+}
+
+.desktopMenu {
+  display: none;
+}
+
+@media (min-width: 900px) {
+  .desktopMenu {
+    display: flex;
+    align-items: center;
+    gap: 2.2rem;
+    font-size: 0.80rem;
+    font-weight: 600;
+    color: #831843;
+  }
+}
+
+.desktopMenu a {
+  text-decoration: none;
+  color: inherit;
+  transition: color 0.3s ease;
+  position: relative;
+  padding: 0.25rem 0;
+}
+
+.desktopMenu a::after {
+  content: '';
+  position: absolute;
+  width: 0;
+  height: 2px;
+  bottom: -5px;
+  left: 0;
+  background-color: #c12f69;
+  transition: width 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.desktopMenu a:hover {
+  color: #c12f69;
+}
+
+.desktopMenu a:hover::after {
+  width: 100%; 
+}
+
+.actions {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.iconButton {
+  background: rgba(255, 255, 255, 0.25); 
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  border-radius: 50%;
+  color: #000000; 
+  cursor: pointer;
+  width: 2.5rem;
+  height: 2.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.1rem;
+  transition: all 0.2s ease;
+}
+
+.iconButton:hover {
+  opacity: 0.7;
+}
+
+.cartContainer {
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+  color: #000000;
+  font-size: 1.25rem;
+  transition: opacity 0.2s ease;
+}
+
+.cartContainer:hover {
+  opacity: 0.7;
+}
+
+.menuButton {
+  display: flex;
+}
+
+@media (min-width: 900px) {
+  .menuButton {
+    display: none;
+  }
+}
+
+/* --- MENÚ MÓVIL ESTILIZADO --- */
+.mobileMenu {
+  background-color: #ffffff;
+  border-top: 1px solid #f3f4f6;
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+  animation: slideDown 0.3s ease forwards;
+}
+
+.mobileMenu a {
+  display: block;
+  padding: 0.75rem 1rem;
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: #831843;
+  text-decoration: none;
+  position: relative;
+  border-radius: 8px; /* Bordes redondeados elegantes */
+  transition: all 0.25s ease;
+}
+
+/* Efecto hover móvil: cambia el fondo sutilmente y desplaza el texto un poco hacia la derecha */
+.mobileMenu a:hover {
+  background-color: #fff1f2;
+  color: #ff2a6d;
+  padding-left: 1.25rem; 
+}
+
+@keyframes slideDown {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Poppins', sans-serif;
+}

@@ -1,0 +1,47 @@
+/* Catalog.module.css */
+.catalogContainer {
+  padding: 40px 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.title {
+  text-align: center;
+  text-transform: uppercase;
+  margin-bottom: 30px;
+  color: #d63384; /* Color rosa acorde a tu marca */
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr); /* Móvil */
+  gap: 15px;
+}
+
+@media (min-width: 768px) {
+  .grid { grid-template-columns: repeat(4, 1fr); /* Desktop */ }
+}
+
+.card {
+  text-decoration: none;
+  background: #fff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+  transition: transform 0.2s;
+}
+
+.card:hover { transform: scale(1.03); }
+
+.card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.info { padding: 15px; text-align: center; }
+
+.info h3 { font-size: 0.9rem; margin: 0; color: #333; }
+
+.info span { font-weight: bold; color: #d63384; }
+

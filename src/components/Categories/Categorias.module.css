@@ -1,0 +1,106 @@
+/* --- SECCIÓN CATEGORÍAS --- */
+.categoriesSection {
+  width: 100%;
+  margin: 4rem 0;
+  font-family: 'Poppins', sans-serif;
+  text-align: center;
+}
+
+.categoriesMainTitle {
+  font-size: 2.2rem;
+  font-weight: 800;
+  color: #db2777; /* Rosa característico */
+  letter-spacing: 0.05em;
+  margin-bottom: 2.5rem;
+  text-transform: uppercase;
+}
+
+/* Grilla de 4 columnas con gap: 0 para que queden totalmente pegadas */
+.categoriesGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0; 
+  width: 100%;
+}
+
+/* Tarjeta individual de categoría */
+.categoryCard {
+  text-decoration: none;
+  display: block;
+  overflow: hidden;
+  position: relative;
+}
+
+.categoryImgContainer {
+  position: relative;
+  width: 100%;
+  height: 450px; /* Altura ideal para un look profesional tipo banner/retrato */
+  overflow: hidden;
+  background-color: #f3f4f6;
+  border-radius: 0; /* Sin bordes redondeados individuales para lograr el efecto continuo */
+}
+
+.categoryImg {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+  transition: transform 0.5s ease;
+}
+
+.categoryCard:hover .categoryImg {
+  transform: scale(1.05); /* Efecto zoom elegante al pasar el mouse */
+}
+
+/* Capa oscura sutil en la parte inferior para resaltar el texto blanco */
+.overlay {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  padding: 2rem 0;
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.6), transparent);
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+}
+
+.categoryTitle {
+  font-size: 1.3rem;
+  font-weight: 750;
+  color: #ffffff; /* Letras blancas sobre la franja inferior de la foto */
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  margin: 0;
+}
+
+/* --- RESPONSIVO --- */
+@media (max-width: 1024px) {
+  .categoriesGrid {
+    grid-template-columns: repeat(2, 1fr); /* 2x2 en tablets */
+  }
+  
+  .categoryImgContainer {
+    height: 380px;
+  }
+}
+
+@media (max-width: 640px) {
+  .categoriesSection {
+    margin: 2.5rem auto;
+  }
+
+  .categoriesMainTitle {
+    font-size: 1.6rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .categoriesGrid {
+    grid-template-columns: 1fr; /* Una sola columna en celulares para mantener el impacto visual */
+  }
+
+  .categoryImgContainer {
+    height: 320px;
+  }
+}
