@@ -256,5 +256,163 @@ export const allProducts = [
           "/images/Rise shine  Conquer1.png",
     ],
     "description": "Levántate, brilla y conquista con Rise Shine Conquer de Kevin & Coco."
+  },
+
+  {
+    "id":"Bloom Tropical Luminous",
+    "brand":"Bloomshell",
+    "category":"mejillas",
+    "name":"Bloom Tropical Luminous",
+    "price":"$29.000 COP",
+    "image":"/images/Bloom tropical luminous 1.png",
+    "images":[
+     "/images/Bloom tropical luminous 1.png",
+     "/images/Bloom tropical luminous.png"
+    ],
+    "description":"Consigue ese efecto 'recién llegada del trópico' con Bloom Tropical Luminous de Bloomshell, un bronzer compacto 2 en 1 que combina un tono dorado iluminador y un tono bronceado mate"
+    
+  },
+
+  {
+    "id":"Bloom Tropical Matte",
+    "brand":"Bloomshell",
+    "category":"mejllas",
+    "name":"Bloom Tropical Matte",
+    "price":"$30.500 COP",
+    "image":"/images/Bloom Tropical Matte.png",
+    "images":[
+       "/images/Bloom Tropical Matte.png",
+       "/images/Bloom Tropical Matte 1.png"
+    ],
+    "description":"Súmale calidez a tu piel sin brillo de más con Bloom Tropical Matte de Bloomshell, la versión mate del dúo bronzer que ya conoces: el mismo estuche 2 en 1 con espejo integrado, pero esta vez con dos tonos cremosos de acabado completamente mate."
+    
+  },
+
+    {
+    "id":"Hightouille",
+    "brand":"Trendy by Camila Orrego",
+    "category":"mejillas",
+    "name":"Hightouille",
+    "price":"$15.000 COP",
+    "image":"/images/Hightouille.png",
+    "images":[
+      "/images/Hightouille.png",
+      "/images/Hightouille 1.png"
+    ],
+    "description":"Directo de la quesería más glam: Hightouille de Trendy by Camila Orrego es un iluminador horneado con un empaque tan tierno que da risa, protagonizado por un ratoncito pintor rodeado de trocitos de queso — el juego de palabras con 'Ratatouille' que no vas a olvidar."
+    
+  },
+
+  {
+    "id":"Hollywood",
+    "brand":"Trendy by Camila Orrego",
+    "category":"Ojos",
+    "name":"Hollywood",
+    "price":"$14.000 COP",
+    "image":"/images/Hollywood.png",
+    "images":[
+       "/images/Hollywood.png",
+       "/images/Hollywood 1.png",
+    ],
+    "description":"Siéntete toda una estrella con la paleta Hollywood de Trendy by Camila Orrego, una caja alargada estilo alfombra roja con claqueta, trofeo, estrella de la fama y boleto de cine — puro glamour de la industria del cine metido en tu neceser.",
+
+  },
+
+  {
+     "id":"Cloud Highlighter",
+     "brand":"Trendy by Camila Orrego",
+     "category":"mejillas",
+     "name":"Cloud Highlighter",
+     "price":"$14.000 COP",
+     "image":"/images/Cloud highlighter 2.png",
+     "images":[
+         "/images/Cloud highlighter 2.png",
+            "/images/Cloud highlighter 1.png",
+               "/images/Cloud highlighter.png"
+     ],
+     "description":"Ilumínate suave como una nube con Cloud Highlighter de Trendy by Camila Orrego, un trío de iluminadores en un empaque verde menta tan tierno como su ilustración: una chica de cabello rizado rosado rodeada de nubes con carita y pajaritos."
+
+  },
+
+  {
+     "id":"Cute Kitty 9 Eyeshadow Palette",
+     "brand":"Kevin & Coco",
+      "category":"Ojos",
+      "name":"Cute Kitty 9 Eyeshadow Palette",
+      "price":"$10.700 COP",
+      "image":"/images/Cute Kitty 9 Eyeshadow Palette 1.png",
+      "images":[
+            "/images/Cute Kitty 9 Eyeshadow Palette 1.png",
+          "/images/Cute Kitty 9 Eyeshadow Palette.png",
+          "/images/Cute Kitty 9 Eyeshadow Palette 2.png",
+      ],
+      "descripcion":"Juega con tus ojos como toda una gatita con Cute Kitty de Kevin & Coco, una paleta de 9 sombras en un empaque transparente rosado con caritas de gato en relieve en varios de los cuadros — un detalle tierno que se siente antes de verse."
+
+  },
+
+  {
+    "id":"Safari Boom",
+    "brand":"Trendy by Camila Orrego",
+    "category":"Ojos",
+    "name":"Safari Boom",
+    "price":"$14.000 COP",
+    "image":"/images/Safari boom.png",
+    "images":[
+             "/images/Safari boom.png",
+          "/images/Safari  boom 1.png",
+          "/images/Safari  boom 2.png",
+    ],
+     "descripcion":"Súbete a la aventura más dulce con Safari Boom de Trendy by Camila Orrego, una paleta de sombras con una jirafita mascando chicle rosado como protagonista de un empaque en tonos lila y menta que enamora antes de abrirlo.",
+  },
+
+    {
+    "id":"Cloud Palette",
+    "brand":"Trendy by Camila Orrego",
+    "category":"Ojos",
+    "name":"Cloud Palette",
+    "price":"$14.000 COP",
+    "image":"/images/Cloud Palette.png",
+    "images":[
+      "/images/Cloud Palette.png",
+      "/images/Cloud Palette 1.png",
+      "/images/Cloud Palette 2.png"
+    ],
+     "descripcion":"La versión ojos de la familia Cloud llegó: Cloud Palette de Trendy by Camila Orrego, una paleta en un empaque naranja con la misma chica soñadora entre nubes, sol y estrellas fugaces que ya conoces de Cloud Highlighter.",
+  },
+
+  {
+     "id":"Velvet Crush 3 en 1",
+     "brand":"Bloomshell",
+     "category":"mejillas",
+     "name":"Velvet Crush 3 en 1",
+     "price":"$37.000 COP",
+     "image":"/images/Velvet Crush 3 en 1 - 1.png",
+     "images":[
+        "/images/Velvet Crush 3 en 1 - 1.png",
+         "/images/Velvet Crush 3 en 1 - 2.png",
+          "/images/Velvet Crush 3 en 1 - 3.png",
+              "/images/Velvet Crush 3 en 1 - 4.png",
+     ],
+     "descripcion":"Un rubor para cada mood: Velvet Crush 3 en 1 de Bloomshell viene en un estuche rectangular rosa con detalles dorados y el logo 'B' de la marca, y esconde tres texturas del mismo tono —una luminosa, una cremosa y una mate— para que elijas cuánto brillo quieres ese día.",     
+  },
+
+  {
+    "id":"Twinkle Touch",
+    "brand":"ruby-rose",
+    "category":"Ojos / Rostro",
+    "name":"Twinkle Touch",
+    "price":"$18.500 COP",
+    "image": "/images/Twinkle touch.png",
+    "descripcion":"Un solo producto, doble función: Twinkle Touch de Ruby Rose es una sombra e iluminador individual en un compacto redondo rosado que brilla desde antes de abrirlo."
+  },
+
+  {
+    "id":"Crystal Glow",
+    "brand":"ruby-rose",
+     "category":"mejillas",
+     "name":"Crystal Glow",
+       "price":"$26.000 COP",
+       "image":"/images/Crystal Glow.png",
+        "descripcion":"El toque final de un maquillaje luminoso: Crystal Glow de Ruby Rose es un iluminador horneado en compacto redondo rosado, con una fórmula compacta de alta pigmentación y acabado perlado."
   }
 ];

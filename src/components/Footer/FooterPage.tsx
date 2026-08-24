@@ -24,7 +24,6 @@ function Footer() {
           </div>
         </div>
 
-        {/* Columna 2: Horarios */}
         <div className={styles.footerColumn}>
           <h3 className={styles.footerTitle}>HORARIOS</h3>
           <p className={styles.footerText}>Lunes a Domingo</p>
@@ -39,15 +38,29 @@ function Footer() {
         </div>
 
         {/* Columna 4: Métodos de Pago */}
-        <div className={styles.footerColumn}>
-          <h3 className={styles.footerTitle}>METODOS DE PAGO</h3>
-          <div className={styles.paymentMethodsGrid}>
-            <span className={styles.paymentBadge}>VISA</span>
-            <span className={styles.paymentBadge}>Mastercard</span>
-            <span className={styles.paymentBadge}>PayPal</span>
-            <span className={styles.paymentBadge}>Transferencia</span>
-          </div>
-        </div>
+       <div className={styles.footerColumn}>
+  <h3 className={styles.footerTitle}>METODOS DE PAGO</h3>
+  <div className={styles.paymentMethodsGrid}>
+    <div className={styles.paymentIconBox}>
+      <img src="/images/visa logo final.png" alt="Visa" className={styles.paymentImg} />
+    </div>
+    <div className={styles.paymentIconBox}>
+      <img src="/images/mastaer card final.png" alt="Mastercard" className={styles.masterIcon} />
+    </div>
+    <div className={styles.paymentIconBox}>
+      <img src="/images/PayPal-Logo-final.png" alt="PayPal" className={styles.paipalIcon} />
+    </div>
+    <div className={styles.paymentIconBox}>
+      <img src="/images/maestroFinal.png" alt="Maestro" className={styles.paymentImg} />
+    </div>
+    <div className={styles.paymentIconBox}>
+      <img src="/images/visa electron.png" alt="Visa Electron" className={styles.visaElectron} />
+    </div>
+    <div className={styles.paymentIconBox}>
+      <img src="/images/pngwing.com (1).png" alt="Transferencia" className={styles.transfere} />
+    </div>
+  </div>
+</div>
 
       </div>
 

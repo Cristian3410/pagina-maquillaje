@@ -34,15 +34,15 @@
   width: 100%;
 }
 
-/* Pista horizontal fluida con efecto magnético */
+/* Pista horizontal fluida */
 .productsGrid {
   display: flex;
   gap: 1.5rem;
   width: 100%;
   overflow-x: auto;
-  scroll-behavior: smooth;
+  /* Se removió scroll-behavior: smooth para evitar conflictos de tirones con JavaScript */
   scroll-snap-type: x mandatory;
-  padding: 2rem 0.5rem; /* Espacio vertical para las animaciones de hover */
+  padding: 2rem 0.5rem; 
   scrollbar-width: none;
   -webkit-overflow-scrolling: touch;
 }
@@ -51,7 +51,7 @@
   display: none;
 }
 
-/* Tarjeta individual con animaciones profesionales de alta gama */
+/* Tarjeta individual */
 .productCard {
   flex: 0 0 260px;
   scroll-snap-align: center;
@@ -75,7 +75,7 @@
   border-color: #ff1867;
 }
 
-/* Contenedor de imagen adaptado para galería interna */
+/* Contenedor de imagen */
 .productImgContainer {
   position: relative;
   width: 100%;
@@ -114,7 +114,7 @@
   align-items: center;
   justify-content: center;
   cursor: pointer;
-  opacity: 0; /* Ocultas hasta hacer hover en la tarjeta */
+  opacity: 0;
   transition: opacity 0.3s ease, background 0.3s ease, color 0.3s ease;
   z-index: 5;
 }

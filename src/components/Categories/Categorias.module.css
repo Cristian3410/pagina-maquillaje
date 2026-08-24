@@ -25,11 +25,11 @@
 
 /* Tarjeta individual de categoría */
 .categoryCard {
-  text-decoration: none;
+ text-decoration: none;
   display: block;
   overflow: hidden;
   position: relative;
-  background-color: #000; /* Fondo negro por seguridad para evitar líneas blancas */
+  background-color: #424141;
 }
 
 .categoryImgContainer {

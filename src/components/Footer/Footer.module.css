@@ -8,6 +8,53 @@
   border-top: 2px solid  #ff1867;
 }
 
+.paymentMethodsGrid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0.6rem;
+  max-width: 220px; /* Ajusta este valor si deseas que la columna sea más ancha o angosta */
+}
+
+/* Caja contenedora fija para que todas midan exactamente lo mismo */
+.paymentIconBox {
+  background: none;
+  border-radius: 8px;
+  height: 38px; /* Altura fija uniforme para todas las tarjetas */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.2rem 0.4rem;
+  transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+.masterIcon{
+  width: 60px;
+}
+
+.paipalIcon{
+  width: 90px;
+}
+
+.visaElectron{
+  width: 60px;
+}
+
+.transfere{
+  width: 100px;
+}
+
+.paymentIconBox:hover {
+  border-color: #ff1867;
+  transform: translateY(-2px);
+}
+
+/* Imagen adaptada para encajar perfectamente en su caja */
+.paymentImg {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain; /* Evita que la imagen se deforme */
+}
+
 .footerContent {
   max-width: 1300px;
   margin: 0 auto;
@@ -112,6 +159,10 @@
   height: 110px; /* Reducido de 200px a 110px para que luzca equilibrado y no gigante */
   object-fit: contain;
   margin-bottom: 0.2rem;
+}
+
+.visaImg{
+  width: 100px;
 }
 
 .footerBrandName {

@@ -4,7 +4,7 @@ import styles from "./TopSales.module.css";
 import { Link } from "react-router-dom";
 import { allProducts } from "../../data/ProductsData"; 
 
-// Interfaz opcional para tipar el producto si usas TypeScript estricto
+
 interface Product {
   id: string;
   brand: string;
@@ -12,18 +12,16 @@ interface Product {
   name: string;
   price: string;
   image: string;
-  images?: string[]; // Propiedad opcional por si agregas más fotos en el futuro
+  images?: string[];
   description: string;
 }
 
-// Subcomponente individual para manejar el estado de las imágenes por tarjeta
 function ProductCardItem({ prod }: { prod: Product }) {
-  // Si el producto tiene 'images' (array), lo usa; si no, toma la 'image' única y la convierte en array
   const imageList: string[] = prod.images && prod.images.length > 0 ? prod.images : [prod.image];
   const [currentImageIndex, setCurrentImageIndex] = useState(0);
 
   const handleNextImage = (e: React.MouseEvent) => {
-    e.preventDefault(); // Evita que se abra el Link al cambiar de foto
+    e.preventDefault();
     e.stopPropagation();
     setCurrentImageIndex((prev) => (prev + 1) % imageList.length);
   };
@@ -43,7 +41,6 @@ function ProductCardItem({ prod }: { prod: Product }) {
           className={styles.productCardImg} 
         />
 
-        {/* Controles de imágenes múltiples (solo aparecen si hay más de 1 foto) */}
         {imageList.length > 1 && (
           <>
             <button className={`${styles.cardArrow} ${styles.cardPrev}`} onClick={handlePrevImage} aria-label="Imagen anterior">
@@ -83,12 +80,17 @@ function TopSales() {
   const scrollCarousel = (direction: "left" | "right") => {
     if (carouselRef.current) {
       const container = carouselRef.current;
-      const cardWidth = 260 + 24; 
+      // Seleccionamos la primera tarjeta para medir su ancho exacto y sumar el gap de 24px (1.5rem)
+      const firstCard = container.querySelector(`.${styles.productCard}`) as HTMLElement;
       
-      container.scrollBy({
-        left: direction === "left" ? -cardWidth : cardWidth,
-        behavior: "smooth",
-      });
+      if (firstCard) {
+        const scrollAmount = firstCard.offsetWidth + 24; 
+        
+        container.scrollBy({
+          left: direction === "left" ? -scrollAmount : scrollAmount,
+          behavior: "smooth",
+        });
+      }
     }
   };
 
