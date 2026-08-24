@@ -3,7 +3,7 @@
   max-width: 1300px;
   margin: 2rem auto 4rem auto;
   padding: 0 2rem;
-  font-family: 'Poppins', sans-serif;
+  font-family: 'Montserrat', sans-serif;
 }
 
 .backButton {
@@ -19,7 +19,7 @@
 }
 
 .backButton:hover {
-  color: #db2777;
+  color: #ff1867;
 }
 
 .detailGrid {
@@ -29,23 +29,70 @@
   align-items: start;
 }
 
-/* Imagen principal */
+
+.galleryContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+
 .imageSection {
-  background-color: #f9fafb;
-  border: 2px solid #f472b6;
+  background-color: #ffffff;
+  border: 2px solid  #ff1867;
   border-radius: 24px;
   overflow: hidden;
   display: flex;
   align-items: center;
   justify-content: center;
-  height: 480px;
+  height: 420px;
   box-shadow: 0 10px 25px rgba(219, 39, 119, 0.08);
 }
 
 .mainImage {
   width: 100%;
   height: 100%;
-  object-fit: cover;
+  object-fit: contain;
+  padding: 1rem;
+}
+
+
+.thumbnailsContainer {
+  display: flex;
+  gap: 0.8rem;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.thumbnailBtn {
+  width: 70px;
+  height: 70px;
+  border: 2px solid #e5e7eb;
+  border-radius: 12px;
+  background: #ffffff;
+  padding: 4px;
+  cursor: pointer;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+}
+
+.thumbnailBtn img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.thumbnailBtn:hover {
+  border-color: #f472b6;
+}
+
+.activeThumbnail {
+  border-color: #ff1867;
+  box-shadow: 0 4px 10px rgba(219, 39, 119, 0.25);
+  transform: scale(1.05);
 }
 
 /* Información */
@@ -74,7 +121,7 @@
 .productPrice {
   font-size: 1.6rem;
   font-weight: 800;
-  color: #db2777;
+  color: #ff1867;
   margin-bottom: 1.5rem;
 }
 
@@ -97,6 +144,7 @@
   display: flex;
   gap: 1.5rem;
   margin-bottom: 2.5rem;
+  align-items: stretch;
 }
 
 .quantitySelector {
@@ -111,12 +159,13 @@
 .qtyBtn {
   background: none;
   border: none;
-  padding: 0.8rem 1.2rem;
-  font-size: 1rem;
+  padding: 0 1.2rem;
+  font-size: 1.1rem;
   font-weight: 700;
   cursor: pointer;
   color: #374151;
   transition: background 0.2s;
+  height: 100%;
 }
 
 .qtyBtn:hover {
@@ -125,21 +174,22 @@
 }
 
 .qtyValue {
-  font-size: 1rem;
+  font-size: 1.1rem;
   font-weight: 700;
-  padding: 0 0.5rem;
+  padding: 0 0.8rem;
   color: #1f2937;
-  min-width: 30px;
+  min-width: 35px;
   text-align: center;
 }
 
 .addToCartBtn {
   flex: 1;
-  background-color: #ff2a7d;
+  background-color: #ff1867;
   color: #ffffff;
   border: none;
   border-radius: 12px;
-  font-size: 0.95rem;
+  padding: 1.2rem 2rem;
+  font-size: 1.1rem;
   font-weight: 800;
   letter-spacing: 0.05em;
   display: flex;
@@ -162,10 +212,10 @@
   display: flex;
   flex-direction: column;
   gap: 0.8rem;
-  background-color: #fff1f2;
+  background-color: #fed6d7;
   padding: 1.2rem;
   border-radius: 12px;
-  border: 1px solid #fecdd3;
+  border: 1px solid #ff1867;
 }
 
 .benefitItem {
@@ -174,11 +224,11 @@
   gap: 0.8rem;
   font-size: 0.85rem;
   font-weight: 600;
-  color: #881337;
+  color: #ff1867;
 }
 
 .benefitIcon {
-  color: #db2777;
+  color: #ff1867;
   font-size: 1rem;
 }
 
@@ -208,5 +258,6 @@
 
   .quantitySelector {
     justify-content: center;
+    padding: 0.5rem 0;
   }
 }

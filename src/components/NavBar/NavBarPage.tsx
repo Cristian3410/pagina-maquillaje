@@ -1,6 +1,7 @@
 import { useState } from "react";
 import { Link } from "react-router-dom";
-import { FaShoppingCart, FaSearch, FaUser } from "react-icons/fa";
+import {  FaSearch, FaUser } from "react-icons/fa";
+import { BsBag } from "react-icons/bs";
 import { IoClose } from "react-icons/io5";
 import { IoMdMenu } from "react-icons/io";
 import styles from "./NavBar.module.css";
@@ -37,7 +38,7 @@ function NavBar() {
             </button>
 
             <div className={styles.iconButton} aria-label="carrito">
-              <FaShoppingCart />
+              <BsBag />
             </div>
 
             <button className={styles.iconButton} aria-label="perfil">

@@ -1,15 +1,85 @@
-import { useRef } from "react";
+import { useRef, useState } from "react";
 import { FaChevronLeft, FaChevronRight } from "react-icons/fa";
 import styles from "./TopSales.module.css";
 import { Link } from "react-router-dom";
 import { allProducts } from "../../data/ProductsData"; 
 
+// Interfaz opcional para tipar el producto si usas TypeScript estricto
+interface Product {
+  id: string;
+  brand: string;
+  category: string;
+  name: string;
+  price: string;
+  image: string;
+  images?: string[]; // Propiedad opcional por si agregas más fotos en el futuro
+  description: string;
+}
+
+// Subcomponente individual para manejar el estado de las imágenes por tarjeta
+function ProductCardItem({ prod }: { prod: Product }) {
+  // Si el producto tiene 'images' (array), lo usa; si no, toma la 'image' única y la convierte en array
+  const imageList: string[] = prod.images && prod.images.length > 0 ? prod.images : [prod.image];
+  const [currentImageIndex, setCurrentImageIndex] = useState(0);
+
+  const handleNextImage = (e: React.MouseEvent) => {
+    e.preventDefault(); // Evita que se abra el Link al cambiar de foto
+    e.stopPropagation();
+    setCurrentImageIndex((prev) => (prev + 1) % imageList.length);
+  };
+
+  const handlePrevImage = (e: React.MouseEvent) => {
+    e.preventDefault();
+    e.stopPropagation();
+    setCurrentImageIndex((prev) => (prev - 1 + imageList.length) % imageList.length);
+  };
+
+  return (
+    <Link to={`/products/${prod.id}`} className={styles.productCard}>
+      <div className={styles.productImgContainer}>
+        <img 
+          src={imageList[currentImageIndex]} 
+          alt={prod.name} 
+          className={styles.productCardImg} 
+        />
+
+        {/* Controles de imágenes múltiples (solo aparecen si hay más de 1 foto) */}
+        {imageList.length > 1 && (
+          <>
+            <button className={`${styles.cardArrow} ${styles.cardPrev}`} onClick={handlePrevImage} aria-label="Imagen anterior">
+              ‹
+            </button>
+            <button className={`${styles.cardArrow} ${styles.cardNext}`} onClick={handleNextImage} aria-label="Imagen siguiente">
+              ›
+            </button>
+
+            <div className={styles.cardDots}>
+              {imageList.map((_, idx) => (
+                <span 
+                  key={idx} 
+                  className={`${styles.dot} ${idx === currentImageIndex ? styles.activeDot : ""}`} 
+                />
+              ))}
+            </div>
+          </>
+        )}
+      </div>
+
+      <div className={styles.productInfo}>
+        <p className={styles.productCategories}>
+          {prod.brand.toUpperCase()} · {prod.category.toUpperCase()}
+        </p>
+        <h3 className={styles.productName}>{prod.name}</h3>
+        <span className={styles.productPrice}>{prod.price}</span>
+      </div>
+    </Link>
+  );
+}
+
 function TopSales() {
-  // 1. Especificamos que la ref es para un div HTML
   const carouselRef = useRef<HTMLDivElement>(null);
   const bestSellersData = allProducts.slice(0, 6); 
 
-  // 2. Definimos que 'direction' solo puede ser 'left' o 'right'
   const scrollCarousel = (direction: "left" | "right") => {
     if (carouselRef.current) {
       const container = carouselRef.current;
@@ -38,18 +108,7 @@ function TopSales() {
 
         <div className={styles.productsGrid} ref={carouselRef}>
           {bestSellersData.map((prod) => (
-            <Link to={`/products/${prod.id}`} key={prod.id} className={styles.productCard}>
-              <div className={styles.productImgContainer}>
-                <img src={prod.image} alt={prod.name} className={styles.productCardImg} />
-              </div>
-              <div className={styles.productInfo}>
-                <p className={styles.productCategories}>
-                  {prod.brand.toUpperCase()} · {prod.category.toUpperCase()}
-                </p>
-                <h3 className={styles.productName}>{prod.name}</h3>
-                <span className={styles.productPrice}>{prod.price}</span>
-              </div>
-            </Link>
+            <ProductCardItem key={prod.id} prod={prod} />
           ))}
         </div>
 

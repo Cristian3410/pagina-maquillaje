@@ -5,25 +5,25 @@ const categoriesData = [
   {
     id: 1,
     title: "PIEL",
-    image: "/imagenPrueba1.jpg", 
+    image: "/images/Piel.png", 
     link: "/category/piel",
   },
   {
     id: 2,
     title: "MEJILLAS",
-    image: "/imagenPrueba1.jpg", 
+    image: "/images/mejillas.png", 
     link: "/category/mejillas",
   },
   {
     id: 3,
     title: "LABIOS",
-    image: "/imagenPrueba1.jpg",
+    image: "/images/labios.png",
     link: "/category/labios",
   },
   {
     id: 4,
     title: "OJOS",
-    image: "/imagenPrueba1.jpg", 
+    image: "/images/ojos.png", 
     link: "/category/ojos",
   },
 ];

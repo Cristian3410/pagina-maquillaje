@@ -9,7 +9,6 @@ function Footer() {
     <footer className={styles.footerContainer}>
       <div className={styles.footerContent}>
         
-        {/* Columna 1: Síguenos en */}
         <div className={styles.footerColumn}>
           <h3 className={styles.footerTitle}>SÍGUENOS EN</h3>
           <div className={styles.socialIcons}>

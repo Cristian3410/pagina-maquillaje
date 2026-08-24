@@ -6,7 +6,7 @@ import styles from "./Home.module.css";
 const slidesData = [
   {
     id: 1,
-    image: "/imagenPrueba1.jpg", 
+    image: "/images/BANNER (1) (1).png", 
     link: "/trendy",
   },
   {

@@ -11,8 +11,8 @@
 
 /* Contenedor principal con fondo rosado suave y borde fucsia */
 .newsletterCard {
-  background-color: #ffdce5; /* Rosa suave de fondo */
-  border: 2px solid #db2777;  /* Borde fucsia/rosado fuerte */
+  background-color: #fed6d7; 
+  border: 2px solid #ff1867;  
   border-radius: 32px;
   padding: 3rem 2.5rem;
   width: 100%;
@@ -40,11 +40,11 @@
 }
 
 .highlightDiscount {
-  color: #db2777;
+  color:#ff1867;
   font-weight: 700;
 }
 
-/* Campo de correo electrónico */
+
 .emailInput {
   width: 100%;
   max-width: 580px;
@@ -104,12 +104,12 @@
 }
 
 .captchaInput:focus {
-  border-color: #db2777;
+  border-color: #ff1867;
 }
 
 /* Botón de Suscribirme */
 .subscribeButton {
-  background-color: #ff2a7d;
+  background-color: #ff1867;
   color: #ffffff;
   border: none;
   padding: 0.95rem 2rem;

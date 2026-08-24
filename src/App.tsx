@@ -11,7 +11,6 @@ function App() {
       <Routes>
         <Route path="/" element={<MainContent />} />
 
-        {/* CAMBIA ESTO: de "/product/:id" a "/products/:id" en plural */}
         <Route path="/products/:id" element={<Products />} />
 
         <Route path="/brand/:brandName" element={<Catalog />} />

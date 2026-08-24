@@ -9,7 +9,7 @@
   text-align: center;
   text-transform: uppercase;
   margin-bottom: 30px;
-  color: #d63384; /* Color rosa acorde a tu marca */
+  color:  #ff1867; 
 }
 
 .grid {
@@ -43,5 +43,5 @@
 
 .info h3 { font-size: 0.9rem; margin: 0; color: #333; }
 
-.info span { font-weight: bold; color: #d63384; }
+.info span { font-weight: bold; color:  #ff1867; }
 

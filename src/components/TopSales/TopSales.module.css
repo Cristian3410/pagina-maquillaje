@@ -4,14 +4,14 @@
   max-width: 1300px;
   margin: 4rem auto 3rem auto;
   padding: 0 2rem;
-  font-family: 'Poppins', sans-serif;
+  font-family: 'Montserrat', sans-serif;
   text-align: center;
 }
 
 .sectionTitle {
   font-size: 2.2rem;
   font-weight: 800;
-  color: #db2777;
+  color: #ff1867;
   letter-spacing: 0.05em;
   margin-bottom: 0.5rem;
   text-transform: uppercase;
@@ -56,7 +56,7 @@
   flex: 0 0 260px;
   scroll-snap-align: center;
   background: #ffffff;
-  border: 2px solid #f472b6;
+  border: 2px solid #ff1867;
   border-radius: 24px;
   padding: 1.5rem 1rem;
   display: flex;
@@ -64,19 +64,20 @@
   align-items: center;
   justify-content: space-between;
   box-shadow: 0 8px 20px rgba(219, 39, 119, 0.08);
-  /* Curva de aceleración profesional (efecto resorte suave) */
   transition: transform 0.5s cubic-bezier(0.25, 1, 0.5, 1), box-shadow 0.4s ease, border-color 0.3s ease;
   text-decoration: none;
   cursor: pointer;
 }
 
 .productCard:hover {
-  transform: scale(1.05) translateY(-10px); /* Zoom combinado con elevación */
+  transform: scale(1.05) translateY(-10px);
   box-shadow: 0 20px 40px rgba(219, 39, 119, 0.25);
-  border-color: #db2777;
+  border-color: #ff1867;
 }
 
+/* Contenedor de imagen adaptado para galería interna */
 .productImgContainer {
+  position: relative;
   width: 100%;
   height: 190px;
   display: flex;
@@ -96,6 +97,65 @@
   transform: scale(1.08); 
 }
 
+/* --- CONTROLES DE IMÁGENES MÚLTIPLES --- */
+.cardArrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(255, 255, 255, 0.85);
+  border: 1px solid #ff1867;
+  color: #ff1867;
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  font-size: 16px;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  opacity: 0; /* Ocultas hasta hacer hover en la tarjeta */
+  transition: opacity 0.3s ease, background 0.3s ease, color 0.3s ease;
+  z-index: 5;
+}
+
+.productCard:hover .cardArrow {
+  opacity: 1;
+}
+
+.cardArrow:hover {
+  background: #ff1867;
+  color: #ffffff;
+}
+
+.cardPrev { left: 4px; }
+.cardNext { right: 4px; }
+
+/* Indicadores en puntos de las fotos secundarias */
+.cardDots {
+  position: absolute;
+  bottom: 0;
+  display: flex;
+  gap: 4px;
+  justify-content: center;
+  width: 100%;
+  z-index: 4;
+}
+
+.dot {
+  width: 6px;
+  height: 6px;
+  background-color: #cbd5e1;
+  border-radius: 50%;
+  transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.activeDot {
+  background-color: #ff1867;
+  transform: scale(1.25);
+}
+
+/* Información del producto */
 .productInfo {
   width: 100%;
   text-align: left;
@@ -124,17 +184,17 @@
 .productPrice {
   font-size: 1.1rem;
   font-weight: 800;
-  color: #db2777;
+  color: #ff1867;
 }
 
-/* Flechas de navegación con efecto de rebote estético */
+/* Flechas de navegación del carrusel principal */
 .sectionArrow {
   position: absolute;
   top: 50%;
   transform: translateY(-50%);
   background: #ffffff;
-  border: 2px solid #db2777;
-  color: #db2777;
+  border: 2px solid #ff1867;
+  color: #ff1867;
   font-size: 1.2rem;
   width: 3.5rem;
   height: 3.5rem;
@@ -149,7 +209,7 @@
 }
 
 .sectionArrow:hover {
-  background: #db2777;
+  background: #ff1867;
   color: #ffffff;
   transform: translateY(-50%) scale(1.15);
 }

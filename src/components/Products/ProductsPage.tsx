@@ -3,15 +3,21 @@ import { useState } from "react";
 import { FaChevronLeft, FaShoppingCart, FaTruck, FaShieldAlt } from "react-icons/fa";
 import styles from "./Products.module.css"; 
 
-// 1. Importa tu array global de productos
 import { allProducts } from "../../data/ProductsData.tsx"; 
 
 function Products() {
-  const { id } = useParams(); // Captura el identificador de la URL (ej. "rubor-beverly")
+  const { id } = useParams(); 
   const [quantity, setQuantity] = useState(1);
-
-  // 2. Busca el producto en tu base de datos global en lugar de usar un array local
+  
   const product = allProducts.find((p) => p.id === id);
+
+  // Preparamos el array de imágenes (si existe 'images' lo usa, sino usa la 'image' principal)
+  const imageList: string[] = product && product.images && product.images.length > 0 
+    ? product.images 
+    : product ? [product.image] : [];
+
+  // Estado para la imagen seleccionada actualmente en la vista de detalles
+  const [selectedImage, setSelectedImage] = useState(0);
 
   if (!product) {
     return (
@@ -33,12 +39,32 @@ function Products() {
       </Link>
 
       <div className={styles.detailGrid}>
-        {/* Imagen grande del producto */}
-        <div className={styles.imageSection}>
-          <img src={product.image} alt={product.name} className={styles.mainImage} />
+        {/* Sección de Imágenes (Principal + Miniaturas) */}
+        <div className={styles.galleryContainer}>
+          <div className={styles.imageSection}>
+            <img 
+              src={imageList[selectedImage]} 
+              alt={product.name} 
+              className={styles.mainImage} 
+            />
+          </div>
+
+          {imageList.length > 1 && (
+            <div className={styles.thumbnailsContainer}>
+              {imageList.map((img, index) => (
+                <button
+                  key={index}
+                  className={`${styles.thumbnailBtn} ${selectedImage === index ? styles.activeThumbnail : ""}`}
+                  onClick={() => setSelectedImage(index)}
+                >
+                  <img src={img} alt={`${product.name} miniatura ${index + 1}`} />
+                </button>
+              ))}
+            </div>
+          )}
         </div>
 
-        {/* Información, Precio, Descripción y Compra */}
+
         <div className={styles.infoSection}>
           <span className={styles.productCategory}>
             {product.brand ? `${product.brand.toUpperCase()} · ` : ""}
