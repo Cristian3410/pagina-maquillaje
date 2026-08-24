@@ -13,7 +13,7 @@ interface Product {
   price: string;
   image: string;
   images?: string[];
-  description: string;
+ description?: string;
 }
 
 function ProductCardItem({ prod }: { prod: Product }) {
