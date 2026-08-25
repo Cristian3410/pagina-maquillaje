@@ -346,7 +346,7 @@ export const allProducts = [
           "/images/Cute Kitty 9 Eyeshadow Palette.png",
           "/images/Cute Kitty 9 Eyeshadow Palette 2.png",
       ],
-      "descripcion":"Juega con tus ojos como toda una gatita con Cute Kitty de Kevin & Coco, una paleta de 9 sombras en un empaque transparente rosado con caritas de gato en relieve en varios de los cuadros — un detalle tierno que se siente antes de verse."
+      "description":"Juega con tus ojos como toda una gatita con Cute Kitty de Kevin & Coco, una paleta de 9 sombras en un empaque transparente rosado con caritas de gato en relieve en varios de los cuadros — un detalle tierno que se siente antes de verse."
 
   },
 
@@ -362,7 +362,7 @@ export const allProducts = [
           "/images/Safari  boom 1.png",
           "/images/Safari  boom 2.png",
     ],
-     "descripcion":"Súbete a la aventura más dulce con Safari Boom de Trendy by Camila Orrego, una paleta de sombras con una jirafita mascando chicle rosado como protagonista de un empaque en tonos lila y menta que enamora antes de abrirlo.",
+     "description":"Súbete a la aventura más dulce con Safari Boom de Trendy by Camila Orrego, una paleta de sombras con una jirafita mascando chicle rosado como protagonista de un empaque en tonos lila y menta que enamora antes de abrirlo.",
   },
 
     {
@@ -377,7 +377,7 @@ export const allProducts = [
       "/images/Cloud Palette 1.png",
       "/images/Cloud Palette 2.png"
     ],
-     "descripcion":"La versión ojos de la familia Cloud llegó: Cloud Palette de Trendy by Camila Orrego, una paleta en un empaque naranja con la misma chica soñadora entre nubes, sol y estrellas fugaces que ya conoces de Cloud Highlighter.",
+     "description":"La versión ojos de la familia Cloud llegó: Cloud Palette de Trendy by Camila Orrego, una paleta en un empaque naranja con la misma chica soñadora entre nubes, sol y estrellas fugaces que ya conoces de Cloud Highlighter.",
   },
 
   {
@@ -393,7 +393,7 @@ export const allProducts = [
           "/images/Velvet Crush 3 en 1 - 3.png",
               "/images/Velvet Crush 3 en 1 - 4.png",
      ],
-     "descripcion":"Un rubor para cada mood: Velvet Crush 3 en 1 de Bloomshell viene en un estuche rectangular rosa con detalles dorados y el logo 'B' de la marca, y esconde tres texturas del mismo tono —una luminosa, una cremosa y una mate— para que elijas cuánto brillo quieres ese día.",     
+     "description":"Un rubor para cada mood: Velvet Crush 3 en 1 de Bloomshell viene en un estuche rectangular rosa con detalles dorados y el logo 'B' de la marca, y esconde tres texturas del mismo tono —una luminosa, una cremosa y una mate— para que elijas cuánto brillo quieres ese día.",     
   },
 
   {
@@ -403,7 +403,7 @@ export const allProducts = [
     "name":"Twinkle Touch",
     "price":"$18.500 COP",
     "image": "/images/Twinkle touch.png",
-    "descripcion":"Un solo producto, doble función: Twinkle Touch de Ruby Rose es una sombra e iluminador individual en un compacto redondo rosado que brilla desde antes de abrirlo."
+    "description":"Un solo producto, doble función: Twinkle Touch de Ruby Rose es una sombra e iluminador individual en un compacto redondo rosado que brilla desde antes de abrirlo."
   },
 
   {
@@ -413,6 +413,487 @@ export const allProducts = [
      "name":"Crystal Glow",
        "price":"$26.000 COP",
        "image":"/images/Crystal Glow.png",
-        "descripcion":"El toque final de un maquillaje luminoso: Crystal Glow de Ruby Rose es un iluminador horneado en compacto redondo rosado, con una fórmula compacta de alta pigmentación y acabado perlado."
+        "description":"El toque final de un maquillaje luminoso: Crystal Glow de Ruby Rose es un iluminador horneado en compacto redondo rosado, con una fórmula compacta de alta pigmentación y acabado perlado."
+  },
+
+/*producto 32 Malteada Bronceadora Body Shine (Toy Story)*/ 
+  {
+    "id":"Malteada Bronceadora Body Shine (Toy Story)",
+    "brand":"Trendy by Camila Orrego",
+    "category":"piel",
+    "name":"Malteada Bronceadora Body Shine (Toy Story)",
+    "price":"$15.000 COP",
+    "image":"/images/Malteada bronceadora body shine (toy story).png",
+    "images":[
+       "/images/Malteada bronceadora body shine (toy story).png",
+        "/images/Malteada bronceadora body shine (toy story) 2.png",
+         "/images/Malteada bronceadora body shine (toy story) 3.png",
+          "/images/Malteada bronceadora body shine (toy story) 4.png"
+    ],
+     "description":"Directo del Rancho Toy Story: Malteada Bronceadora Body Shine es el bronceador corporal de Trendy by Camila Orrego en colaboración con Disney Pixar, en un empaque coleccionable con tus personajes favoritos de la saga."
+  },
+
+  {
+    "id":"Fijador Toy Story",
+    "brand":"trendy-by-camila-orrego",
+    "category":"piel",
+    "name":"Fijador Toy Story",
+    "price":"$25.000 COP",
+    "image":"/images/Fijador Toy Story.png",
+    "images":[
+      "/images/Fijador Toy Story.png",
+      "/images/Fijador Toy Story 1.png",
+      "/images/Fijador Toy Story 2.png"
+    ],
+     "description":" Su fórmula en gel se transforma en un líquido ligero al aplicarse, creando una micro-malla flexible que encapsula el maquillaje y deja un acabado semi-mate sin sensación pesada — libre de fragancia y alcoholes agresivos, ideal para pieles sensibles."
+  },
+  {
+    "id":"Lip Balm Glitter Ham (Playtime)",
+    "brand":"trendy-by-camila-orrego",
+    "category":"Labios",
+    "name":"Lip Balm Glitter Ham (Playtime)",
+    "price":"$15.000 COP",
+    "image":"/images/Lip Balm Glitter Ham.png",
+    "images":[
+        "/images/Lip Balm Glitter Ham.png",
+     "/images/Lip Balm Glitter Ham 1.png",
+      "/images/Lip Balm Glitter Ham 2.png",
+      "/images/Lip Balm Glitter Ham 3.png",
+    ],
+     "description":"Directo del cuarto de juguetes: Lip Balm Playtime de Trendy by Camila Orrego es un bálsamo labial transparente con destellos de brillo, en un empaque rosado con la carita del cerdito Hamm de Toy Story 5."
+  },
+
+ {
+    "id":"Rubor en crema lotso",
+    "brand":"trendy-by-camila-orrego",
+    "category":"piel",
+    "name":"Rubor En Crema Lotso",
+    "price":"$15.000 COP",
+    "image": "/images/Rubor en crema lotso 2.png",
+    "images":[
+       "/images/Rubor en crema lotso 2.png",
+       "/images/Rubor en crema lotso 1.png",
+       "/images/Rubor en crema lotso.png",
+       "/images/Rubor en crema lotso 3.png",
+    ],
+     "description":"Con el aroma y la ternura de Lotso: Rubor En Crema de Trendy by Camila Orrego viene en un empaque rosado con el osito fresa de Toy Story 5 y aplicador tipo esponja para un difuminado perfecto en segundos."
+  },
+  {
+    "id":"Brillo Holográfico Stitch",
+    "brand":"trendy-by-camila-orrego",
+    "category":"labios",
+    "name":"Brillo Holográfico Stitch",
+    "price":"$14.000 COP",
+    "image":"/images/Brillo holografico stitch.png",
+    "images":[
+      "/images/Brillo holografico stitch.png",
+       "/images/Brillo holografico stitch 1.png",
+        "/images/Brillo holografico stitch 2.png",
+         "/images/Brillo holografico stitch 3.png",
+         "/images/Brillo holografico stitch 4.png"
+    ],
+     "description":"Con toda la magia de Stitch: Brillo Holográfico de Trendy by Camila Orrego es un gloss transparente con leves destellos holográficos, en un empaque coleccionable de Disney Stitch."
+  },
+  {
+    "id":"Grip Primer Mini (Buzz Lightyear)",
+    "brand":"trendy-by-camila-orrego",
+    "category":"piel",
+    "name":"Grip Primer Mini (Buzz Lightyear)",
+    "price":"$20.000 COP",
+    "image":"/images/Grip Primer mini (Buzz Lightyear) 1.png",
+    "images":[
+      "/images/Grip Primer mini (Buzz Lightyear) 1.png",
+      "/images/Grip Primer mini (Buzz Lightyear).png",
+    ],
+     "description":"Prepara tu piel para una misión de larga duración: Grip Primer Mini de Trendy by Camila Orrego es un primer en gel con la escuadra de Buzz Lightyear en un empaque lila de Toy Story 5, en presentación mini para llevar a todos lados."
+  },
+  {
+    "id":"Grip Primer Grande (Buzz Lightyear)",
+    "brand":"trendy-by-camila-orrego",
+    "category":"piel",
+    "name":"Grip Primer Grande (Buzz Lightyear)",
+    "price":"$30.000 COP",
+    "image":"/images/Grip primer grande (Buzz Lightyear).png",
+     "descripcion":"La versión grande de la misión: Grip Primer de Trendy by Camila Orrego en el mismo diseño lila con Buzz Lightyear de Toy Story 5, pero en tamaño completo para que rinda mucho más."
+  },
+  {
+    "id":"Kit Labios En Barra Princesas (Rapunzel)",
+    "brand":"trendy-by-camila-orrego",
+    "category":"labios",
+    "name":"Kit Labios En Barra Princesas (Rapunzel)",
+    "price":"$24.000 COP",
+    "image":"/images/Kit labios en barra princesa (rapunzel).png",
+    "images":[
+      "/images/Kit labios en barra princesa (rapunzel).png",
+         "/images/Kit labios en barra (rapunzel) 1.png"
+    ],
+     "descripcion":"Labios de cuento de hadas: el Kit Labios En Barra Princesas de Trendy by Camila Orrego trae delineador y labial a juego en un empaque lila con Rapunzel, edición de la colección Disney Princesa."
+  },
+  {
+    "id":"Kit Labios Gloss Princesas",
+    "brand":"trendy-by-camila-orrego",
+    "category":"labios",
+    "name":"Kit Labios Gloss Princesas",
+    "price":"$24.000 COP",
+    "image":"/images/Kit labios gloss princesas.png",
+    "images":[
+        "/images/Kit labios gloss princesas.png",
+        "/images/Kit labios gloss princesas 1.png",
+    ],
+     "description":"Otro dúo de princesas para tus labios: Kit Labios Gloss Princesas de Trendy by Camila Orrego combina un delineador retráctil con un gloss nude, en un empaque amarillo y rosa con Rapunzel, Bella y Cenicienta."
+  },
+  {
+    "id":"Labial Doble Vaquero (Toy Story)",
+    "brand":"trendy-by-camila-orrego",
+    "category":"labios",
+    "name":"Labial Doble Vaquero (Toy Story)",
+    "price":"$15.000 COP",
+    "image":"/images/Labial doble baquero (toy story) 1.png",
+    "images":[
+       "/images/Labial doble baquero (toy story).png",
+       "/images/Labial doble baquero (toy story) 1.png",
+       "/images/Labial doble baquero (toy story) 2.png",
+       "/images/Labial doble baquero (toy story) 3.png",
+       "/images/Labial doble baquero (toy story) 4.png",
+        "/images/Labial doble baquero (toy story) 5.png",
+    ],
+     "descripcion":"Ensilla y sal por más: Labial Doble Vaquero de Trendy by Camila Orrego es un labial de doble punta inspirado en la temática vaquera de Toy Story 5, con dos ediciones coleccionables: una con Buzz Lightyear en tonos crema/espacial y otra con Jessie y su caballo Bala en amarillo cactus."
+  },
+  {
+    "id":"Paleta de Sombras Cherry (22 colores)",
+    "brand":"Kevin & Coco",
+    "category":"ojos",
+    "name":"Paleta de Sombras Cherry (22 colores)",
+    "price":"$32.000 COP",
+    "image":"/images/Paleta de  sombras cherry (22 colores).png",
+    "images":[
+    "/images/Paleta de  sombras cherry (22 colores).png",
+     "/images/Paleta de  sombras cherry (22 colores) 1.png"
+    ],
+     "description":"Un festín de color: la Paleta Cherry de Kevin & Coco trae 22 sombras en un compacto hexagonal holográfico rosa y amarillo, decorado con cerezas y un moño verde, con espejo incluido para aplicar en cualquier lugar."
+  },
+  {
+    "id":"Paleta de Sombras Ice Cream (22 colores)",
+    "brand":"Kevin & Coco",
+    "category":"ojos",
+    "name":"Paleta de Sombras Ice Cream (22 colores)",
+    "price":"$32.000 COP",
+    "image":"/images/Paleta de  sombras ice cream (22 colores).png",
+    "images":[
+        "/images/Paleta de  sombras ice cream (22 colores).png",
+        "/images/Paleta de  sombras ice cream (22 colores) 1.png"
+    ],
+     "description":"Dulce como un helado: la Paleta Ice Cream de Kevin & Coco trae 22 sombras en un compacto hexagonal morado decorado con un cupcake y espejo grande incluido, ideal para armar looks desde suaves hasta intensos en un solo lugar."
+  },
+  {
+    "id":"Eje Cafetero",
+    "brand":"Engol Collections",
+    "category":"ojos",
+    "name":"Eje Cafetero",
+    "price":"$46.500 COP",
+    "image":"/images/Eje cafetero 1.png",
+    "images":[
+       "/images/Eje cafetero 1.png",
+        "/images/Eje cafetero.png"
+    ],
+     "description":"Un homenaje al corazón cafetero de Colombia: la paleta Eje Cafetero de Engol Collections reúne tonos tierra en un empaque vinotinto con detalles dorados inspirado en postales de pueblos cafeteros, jeeps y fincas."
+  },
+  {
+    "id":"Sombra Vaquera (Toy Story)",
+    "brand":"trendy-by-camila-orrego",
+    "category":"ojos",
+    "name":"Sombra Vaquera (Toy Story)",
+    "price":"$20.000 COP",
+    "image":"/images/Sombra vaquera (toy story).png",
+    "images":[
+        "/images/Sombra vaquera (toy story).png",
+         "/images/Sombra vaquera (toy story) 1.png",
+         "/images/Sombra vaquera (toy story) 2.png",
+
+    ],
+     "description":"Ensilla tu look: Sombra Vaquera de Trendy by Camila Orrego es una paleta de sombras inspirada en la temática vaquera de Toy Story 5, con Buzz Lightyear, Jessie y Woody ilustrados en un empaque azul y amarillo con estrellitas."
+  },
+  {
+    "id":"Paleta de Sombras Toy Story",
+    "brand":"trendy-by-camila-orrego",
+    "category":"ojos",
+    "name":"Paleta de Sombras Toy Story",
+    "price":"$40.000 COP",
+    "image":"/images/Paleta de sombras toy story.png",
+    "images":[
+       "/images/Paleta de sombras toy story 1.png",
+          "/images/Paleta de sombras toy story.png"
+    ],
+     "descripcion":"Toda la película en una sola paleta: la Paleta de Sombras Toy Story de Trendy by Camila Orrego reúne 38 tonos en un empaque lila con Jessie, Woody, Buzz Lightyear y los Aliens de Toy Story 5."
+  },
+
+  {
+    "id":"Kit Labios Toy Story Marcianos",
+    "brand":"trendy-by-camila-orrego",
+    "category":"labios",
+    "name":"Kit Labios Toy Story Marcianos",
+    "price":"",
+    "image":"/images/Kit labios toy story marcianos.png",
+    "images":[
+      "/images/Kit labios toy story marcianos.png",
+       "/images/Kit labios toy story marcianos 1.png",
+       "/images/Kit labios toy story marcianos 2.png",
+    ],
+     "descripcion":"Un arsenal completo de labios: el Kit Labios Toy Story Marcianos de Trendy by Camila Orrego trae 4 productos para labios en una cosmetiquera roja y azul con los Aliens de Toy Story, con gancho para colgar."
+  },
+
+  {
+    "id":"Tintas Vaqueras (Toy Story)",
+    "brand":"trendy-by-camila-orrego",
+    "category":"labios",
+    "name":"Tintas Vaqueras (Toy Story)",
+    "price":"$20.000 COP",
+    "image":"/images/Tintas vaqueras toy story 1.png",
+    "images":[
+       "/images/Tintas vaqueras toy story 1.png",
+       "/images/Tintas vaqueras toy story 2.png",
+       "/images/Tintas vaqueras toy story 3.png",
+       "/images/Tintas vaqueras toy story 4.png",
+       "/images/Tintas vaqueras toy story 5.png",
+       "/images/Tintas vaqueras toy story 6.png",
+       "/images/Tintas vaqueras toy story 7.png",
+       "/images/Tintas vaqueras toy story 8.png",
+    ],
+     "description":"Color que no se mueve ni con lazo: Tintas Vaqueras de Trendy by Camila Orrego es una línea de tintas líquidas de Toy Story 5, con ediciones de empaque de Buzz Lightyear y de Woody."
+  },
+
+  {
+    "id":"Mini Rubor Lotso",
+    "brand":"trendy-by-camila-orrego",
+    "category":"piel",
+    "name":"Mini Rubor Lotso",
+    "price":"$20.000 COP",
+    "image":"/images/Mini rubor lotso.png",
+    "images":[
+            "/images/Mini rubor lotso.png",
+         "/images/Mini rubor lotso 1.png",
+          "/images/Mini rubor lotso 2.png",
+            "/images/Mini rubor lotso 3.png",
+    ],
+     "description":"Un toque de color para llevar a todos lados: Mini Rubor Lotso de Trendy by Camila Orrego viene en un formato ultra compacto con espejo integrado y empaque rosa fucsia con el oso Lotso y un arcoíris de Toy Story."
+  },
+  {
+    "id":"Base Tinta Queen",
+    "brand":"trendy-by-camila-orrego",
+    "category":"piel",
+    "name":"Base Tinta Queen",
+    "price":"$24.000 COP",
+    "image":"/images/Base tinta queen.png",
+    "images":[
+      "/images/Base tinta queen.png",
+      "/images/Base tinta queen 1.png",
+    ],
+     "description":"Con aire de realeza: Base Tinta Queen de Trendy by Camila Orrego viene en un empaque crema con un camafeo dorado y detalles florales, con textura fluida tipo tinta."
+  },
+  {
+    "id":"Lápiz Ojos y Cejas (Toy Story)",
+    "brand":"trendy-by-camila-orrego",
+    "category":"ojos",
+    "name":"Lápiz Ojos y Cejas (Toy Story)",
+    "price":"$15.000 COP",
+    "image":"/images/Lapiz ojos y cejas (toy story).png",
+    "images":[
+      "/images/Lapiz ojos y cejas (toy story).png",
+       "/images/Lapiz ojos y cejas (toy story) 1.png"
+    ],
+     "description":"Cejas definidas al estilo Toy Story 5: el Lápiz Ojos y Cejas de Trendy by Camila Orrego viene en empaque rosa con ediciones de Bo Peep y Woody, con punta fina para un trazo preciso."
+  },
+  {
+    "id":"Iluminador Corporal Urban",
+    "brand":"trendy-by-camila-orrego",
+    "category":"rostro",
+    "name":"Iluminador Corporal Urban",
+    "price":"$19.000 COP",
+    "image":"/images/Iluminador corporal urban.png",
+    "images":[
+      "/images/Iluminador corporal urban.png",
+      "/images/Iluminador corporal urban 1.png",
+        "/images/Iluminador corporal urban 2.png"
+    ],
+     "description":"Brillo con actitud: Iluminador Corporal Urban de Trendy by Camila Orrego es un iluminador líquido en frasco con gotero, de la línea 'Trendy Locura', en empaque fucsia con arte urbano de una chica en moto."
+  },
+  {
+    "id":"Contorno Rubor Villanos",
+    "brand":"trendy-by-camila-orrego",
+    "category":"piel",
+    "name":"Contorno Rubor Villanos",
+    "price":"$24.000 COP",
+    "image":"/images/Contorno rubor villanos.png",
+    "images":[
+      "/images/Contorno rubor villanos.png",
+      "/images/Contorno rubor villanos 1.png",
+       "/images/Contorno rubor villanos 2.png",
+    ],
+     "descripcion":"Con el poder de las villanas de Disney: Contorno Rubor Villanos de Trendy by Camila Orrego es un dúo en polvo con contorno bronceado y rubor coral mate, en un compacto octagonal morado con la Reina Malvada y Úrsula."
+  },
+  {
+    "id":"Trío de Iluminadores Old School",
+    "brand":"Kevin & Coco",
+    "category":"piel",
+    "name":"Trío de Iluminadores Old School",
+    "price":"",
+    "image":"/images/Trio de iluminadores old school 1.png",
+    "images":[
+      "/images/Trio de iluminadores old school 1.png",
+      "/images/Trio de iluminadores old school.png"
+    ],
+     "descripcion":"Brillo con estilo callejero: el Trío de Iluminadores Old School de Kevin & Coco viene en un compacto rosa con 3 tonos — champagne, dorado y bronce — en una caja grafiti con lata de spray y alas."
+  },
+  {
+    "id":"Toallas Desmaquillantes Pool Party (Pequeña)",
+    "brand":"trendy-by-camila-orrego",
+    "category":"piel",
+    "name":"Toallas Desmaquillantes Pool Party (Pequeña)",
+    "price":"$9.000 COP",
+    "image":"/images/toallas desmaquillantes pool party (pequeñas).png",
+    "images":[
+       "/images/toallas desmaquillantes pool party (pequeñas).png",
+       "/images/toallas desmaquillantes pool party (pequeñas) 1.png"
+    ],
+     "description":"Desmaquíllate a la orden del verano: Toallas Desmaquillantes Pool Party de Trendy by Camila Orrego vienen en un empaque verde menta con ilustraciones de piscina, flotadores y chicas tomando el sol, en presentación pequeña para el bolso o para viajar."
+  },
+  {
+    "id":"Toallas Desmaquillantes Pool Party (Grande)",
+    "brand":"trendy-by-camila-orrego",
+    "category":"piel",
+    "name":"Toallas Desmaquillantes Pool Party (Grande)",
+    "price":"$14.000 COP",
+    "image":"/images/toallas desmaquillantes pool party (grandes)1.png",
+     "descripcion":"Desmaquillantes Pool Party de Trendy by Camila Orrego en el mismo empaque verde menta con motivo de piscina, pero en presentación grande con más toallas."
+  },
+  {
+    "id":"Skin Case Aceite Desmaquillante",
+    "brand":"trendy-by-camila-orrego",
+    "category":"piel",
+    "name":"Skin Case Aceite Desmaquillante",
+    "price":"$19.000 COP",
+    "image":"/images/Skin Case Aceite desmaquillante 2.png",
+    "images":[
+     "/images/Skin Case Aceite desmaquillante 2.png",
+     "/images/Skin Case Aceite desmaquillante 1.png",
+     "/images/Skin Case Aceite desmaquillante.png",
+    ],
+     "description":"Desmaquillado profundo sin dejar la piel pesada: Skin Case Aceite Desmaquillante de Trendy by Camila Orrego tiene una textura ligera, no grasosa, que remueve hasta el maquillaje resistente al agua sin irritar cejas ni pestañas."
+  },
+  {
+    "id":"Star Contorno",
+    "brand":"trendy-by-camila-orrego",
+    "category":"piel",
+    "name":"Star Contorno",
+    "price":"$14.000 COP",
+    "image":"/images/Star contorno 2.png",
+    "images":[
+       "/images/Star contorno 2.png",
+         "/images/Star contorno 1.png",
+           "/images/Star contorno.png"
+    ],
+     "description":"De la misma familia que tu Star Rubor: Star Contorno de Trendy by Camila Orrego es un contorno líquido con aplicador de esponja, en empaque dorado a juego con la misma ilustración de la marca."
+  },
+
+
+  {
+     "id":"Kit Primer y Fijador Rose",
+     "brand":"trendy-by-camila-orrego",
+     "category":"piel",
+      "name":"Kit Primer y Fijador Rose",
+      "price":"$19.000 COP",
+      "image":"/images/Kit prime y fijador rose.png",
+      "description":"El dúo que enmarca tu maquillaje: Kit Primer y Fijador Rose de Trendy by Camila Orrego combina un primer de 50ml y un fijador en spray de 30ml, ambos con aroma a rosas y empaque romántico con ilustraciones de perrito y niña con espejo."
+  },
+
+  {
+     "id":"Desmaquillante Bifásico Bob Esponja",
+     "brand":"trendy-by-camila-orrego",
+     "category":"piel",
+      "name":"Desmaquillante Bifásico Bob Esponja",
+      "price":"$25.000 COP",
+      "image":"/images/Desmaquillante bifasico bob esponja 1.png",
+      "images":[
+          "/images/Desmaquillante bifasico bob esponja 1.png",
+          "/images/Desmaquillante bifasico bob esponja.png"
+      ],
+      "description":"Limpieza profunda directo del fondo del mar: Desmaquillante Bifásico Bob Esponja de Trendy by Camila Orrego combina una fase acuosa y una oleosa que, al agitarse, trabajan juntas para remover hasta el maquillaje resistente al agua, en un frasco azul con Bob Esponja y Patricio."
+  },
+
+   {
+     "id":"Desmaquillante Bifásico",
+     "brand":"trendy-by-camila-orrego",
+     "category":"piel",
+      "name":"Desmaquillante Bifásico",
+      "price":"$19.000 COP",
+      "image":"/images/Desmaquillante bifasico.png",
+      "description":"Estilo y limpieza en un solo frasco: Desmaquillante Bifásico de Trendy by Camila Orrego combina una fase acuosa y una oleosa que, al agitarse, remueven hasta el maquillaje resistente al agua, en un empaque morado con la ilustración de una chica con chaqueta de mezclilla y arcoíris."
+  },
+
+   {
+     "id":"Papeletas Forget Shine",
+     "brand":"trendy-by-camila-orrego",
+     "category":"piel",
+      "name":"Papeletas Forget Shine",
+      "price":"$9.000 COP",
+      "image":"/images/Papeletas forget shine.png",
+      "images":[
+         "/images/Papeletas forget shine.png",
+          "/images/Papeletas forget shine 1.png",
+      ],
+      "description":"Adiós a la grasita del día: Papeletas Forget Shine de Trendy by Camila Orrego son hojitas absorbentes formuladas con aloe vera y té verde, en un estuche azul marino tipo cartera con detalles vintage dorados."
+  },
+
+   {
+     "id":"Aloha Primer",
+     "brand":"trendy-by-camila-orrego",
+     "category":"piel",
+      "name":"Aloha Primer",
+      "price":"$14.000 COP",
+      "image":"/images/Aloha primer.png",
+      "images":[
+        "/images/Aloha primer.png",
+        "/images/Aloha primer 1.png"
+      ],
+      "description":"Prepara tu piel para un maquillaje de larga duración: Aloha Primer de Trendy by Camila Orrego es un primer en gel a base de agua, con ácido hialurónico, en un tubo rosa con ilustraciones boho/tropicales dibujadas a mano."
+  },
+
+  {
+     "id":"Iluminador Alegría (Intensamente 2)",
+     "brand":"trendy-by-camila-orrego",
+     "category":"piel",
+      "name":"Iluminador Alegría (Intensamente 2)",
+      "price":"$19.000 COP",
+      "image":"/images/iluminador alegria (intensamente 2)1.png",
+      "images":[
+         "/images/iluminador alegria (intensamente 2)1.png",
+         "/images/iluminador alegria (intensamente 2).png"
+      ],
+      "description":"Todo el brillo de Alegría: Iluminador Alegría de Trendy x Disney·Pixar es un dúo de iluminador en polvo con tonos dorado/champaña y oro rosa, en un compacto en forma de corazón con espejo, de la colección Intensamente 2."
+  },
+
+  {
+     "id":"Bloom Plumping Face Primer",
+     "brand":"Bloomshell",
+     "category":"piel",
+      "name":"Bloom Plumping Face Primer",
+      "price":"$22.000 COP",
+      "image":"/images/Bloom plumpling face primer.png",
+      "images":[
+        "/images/Bloom plumpling face primer.png",
+        "/images/Bloom plumpling face primer 1.png",
+      ],
+      "description":"Luces, maquillaje, cámara y... ¡acción! Bloom Plumping Face Primer de Bloomshell es un primer con ácido hialurónico que suaviza la piel y minimiza la apariencia de los poros creando una capa protectora ligera, en un tubo rosa y transparente."
+  },
+
+  {
+     "id":"Fijador Stay On Finish Matte (Travel Size)",
+     "brand":"Engol Collections",
+     "category":"piel",
+      "name":"Fijador Stay On Finish Matte (Travel Size)",
+      "price":"$21.500 COP",
+      "image":"/images/Fijador Stay On finish matte (travel size).png",
+      "description":"Tu maquillaje intacto todo el día, hasta de viaje: Fijador Stay On Finish Matte de Engol Collections es un spray fijador en formato mini/travel size, en un frasco verde menta con tapa fucsia."
   }
+
 ];
