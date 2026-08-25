@@ -1,23 +1,24 @@
-import { useState } from "react";
+import { useState, type MouseEvent } from "react";
 import { useParams, Link } from "react-router-dom";
 import styles from "./Catalog.module.css";
 import { allProducts } from "../../data/ProductsData"; 
 
-const brandLogos = {
+const brandLogos: Record<string, string> = {
   "bloomshell": "/images/logomarca1.png",
   "trendy": "/images/logomarca6.png",
-  "kevin":"/images/logomarca3.png",
+  "kevin": "/images/logomarca3.png",
   "engol": "/images/logomarca2.png",
   "ruby-rose": "/images/logomarca5.png"
 };
 
 export default function Catalog(){
 
-  const {brandName, categoryName} = useParams();
+  const { brandName, categoryName } = useParams();
   
-  const [currentImageIndexes, setCurrentImageIndexes] = useState({});
+  // Tipamos explícitamente el estado para evitar el error con objetos vacíos {}
+  const [currentImageIndexes, setCurrentImageIndexes] = useState<Record<string, number>>({});
 
-  const handleNextImage = (e, prodId, imagesLength) => {
+  const handleNextImage = (e: MouseEvent<HTMLButtonElement>, prodId: string, imagesLength: number) => {
     e.preventDefault(); // Evita que se abra el Link del producto
     e.stopPropagation();
     setCurrentImageIndexes(prev => {
@@ -27,7 +28,7 @@ export default function Catalog(){
     });
   };
 
-  const handlePrevImage = (e, prodId, imagesLength) => {
+  const handlePrevImage = (e: MouseEvent<HTMLButtonElement>, prodId: string, imagesLength: number) => {
     e.preventDefault();
     e.stopPropagation();
     setCurrentImageIndexes(prev => {
@@ -44,7 +45,7 @@ export default function Catalog(){
       return formattedBrand.includes(searchBrand);
     }
     if(categoryName){
-      return p.category.toLowerCase().includes(categoryName.toLocaleLowerCase());
+      return p.category.toLowerCase().includes(categoryName.toLowerCase());
     }
     return false;
   });
@@ -74,7 +75,7 @@ export default function Catalog(){
        ):(
 
         <div className={styles.grid}>
-          {filtered.map(prod =>{
+          {filtered.map(prod => {
             const imagesList = Array.isArray(prod.images) && prod.images.length > 0 ? prod.images : [prod.image];
             const currentIndex = currentImageIndexes[prod.id] || 0;
             const activeImage = imagesList[currentIndex];
@@ -93,6 +94,7 @@ export default function Catalog(){
                   {imagesList.length > 1 && (
                     <>
                       <button 
+                        type="button"
                         className={styles.prevArrow} 
                         onClick={(e) => handlePrevImage(e, prod.id, imagesList.length)}
                         aria-label="Anterior imagen"
@@ -100,6 +102,7 @@ export default function Catalog(){
                         &#10094;
                       </button>
                       <button 
+                        type="button"
                         className={styles.nextArrow} 
                         onClick={(e) => handleNextImage(e, prod.id, imagesList.length)}
                         aria-label="Siguiente imagen"
@@ -121,8 +124,6 @@ export default function Catalog(){
 
                 <Link to={`/products/${prod.id}`} className={styles.cardLinkText}>
                   <div className={styles.textContainer}>
-                    
-                    {/* En las tarjetas se mantiene el texto original de la marca */}
                     <p>{prod.brand}</p>
                     <p>{prod.name}</p>
                     <p>{prod.price}</p>
