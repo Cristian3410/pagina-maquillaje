@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useState, useEffect } from "react";
 import { Link } from "react-router-dom";
 import { FaChevronLeft, FaChevronRight } from "react-icons/fa";
 import styles from "./Home.module.css";
@@ -6,7 +6,7 @@ import styles from "./Home.module.css";
 const slidesData = [
   {
     id: 1,
-    image: "/images/BANNER (1) (1).png", 
+    image: "/images/BANNER (2).png", 
     link: "/trendy",
   },
   {
@@ -27,8 +27,23 @@ function HomePage() {
     setCurrentSlide((prev) => (prev === 0 ? slidesData.length - 1 : prev - 1));
   };
 
+  // Efecto para el movimiento automático cada 4 segundos (4000ms)
+  useEffect(() => {
+    const timer = setInterval(() => {
+      nextSlide();
+    }, 4000);
+
+    // Limpia el intervalo cuando el componente se desmonte o cambie
+    return () => clearInterval(timer);
+  }, [currentSlide]); // Dependencia actual para reiniciar el ciclo en cada cambio manual o automático
+
   return (
-    <div className={styles.carouselContainer}>
+    <div 
+      className={styles.carouselContainer}
+      // Opcional: Pausar el carrusel si el usuario pasa el mouse por encima
+      onMouseEnter={() => {}} 
+      onMouseLeave={() => {}}
+    >
       {slidesData.map((slide, index) => (
         <div
           key={slide.id}

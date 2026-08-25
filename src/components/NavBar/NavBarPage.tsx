@@ -19,7 +19,7 @@ function NavBar() {
         <div className={styles.navContent}>
           {/* 1. Logo apuntando directamente a la raíz de public */}
           <Link to="/" className={styles.logo}>
-            <img src="/logoEmpresa.png" alt="Logo Empresa" className={styles.imgLogo} />
+            <img src="/images/LOGO GLAM REEBEL PNG.png" alt="Logo Empresa" className={styles.imgLogo} />
           </Link>
 
           {/* MENÚ DESKTOP - Rutas ajustadas para hacer match exacto */}

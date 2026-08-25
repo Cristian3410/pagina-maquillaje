@@ -1,128 +1,117 @@
-import { useRef, useState } from "react";
-import { FaChevronLeft, FaChevronRight } from "react-icons/fa";
 import styles from "./TopSales.module.css";
-import { Link } from "react-router-dom";
 import { allProducts } from "../../data/ProductsData"; 
+import ReactSlick from "react-slick";
+import "slick-carousel/slick/slick.css";
+import "slick-carousel/slick/slick-theme.css";
+import { FaAngleLeft, FaAngleRight } from "react-icons/fa";
+import { Link } from "react-router-dom"; // <--- 1. IMPORTAR LINK
 
+const Slider = ReactSlick.default || ReactSlick;
 
-interface Product {
-  id: string;
-  brand: string;
-  category: string;
-  name: string;
-  price: string;
-  image: string;
-  images?: string[];
- description?: string;
-}
-
-function ProductCardItem({ prod }: { prod: Product }) {
-  const imageList: string[] = prod.images && prod.images.length > 0 ? prod.images : [prod.image];
-  const [currentImageIndex, setCurrentImageIndex] = useState(0);
-
-  const handleNextImage = (e: React.MouseEvent) => {
-    e.preventDefault();
-    e.stopPropagation();
-    setCurrentImageIndex((prev) => (prev + 1) % imageList.length);
-  };
-
-  const handlePrevImage = (e: React.MouseEvent) => {
-    e.preventDefault();
-    e.stopPropagation();
-    setCurrentImageIndex((prev) => (prev - 1 + imageList.length) % imageList.length);
-  };
-
+const PrevArrow = (props) => {
+  const { onClick } = props;
   return (
-    <Link to={`/products/${prod.id}`} className={styles.productCard}>
-      <div className={styles.productImgContainer}>
-        <img 
-          src={imageList[currentImageIndex]} 
-          alt={prod.name} 
-          className={styles.productCardImg} 
-        />
-
-        {imageList.length > 1 && (
-          <>
-            <button className={`${styles.cardArrow} ${styles.cardPrev}`} onClick={handlePrevImage} aria-label="Imagen anterior">
-              ‹
-            </button>
-            <button className={`${styles.cardArrow} ${styles.cardNext}`} onClick={handleNextImage} aria-label="Imagen siguiente">
-              ›
-            </button>
-
-            <div className={styles.cardDots}>
-              {imageList.map((_, idx) => (
-                <span 
-                  key={idx} 
-                  className={`${styles.dot} ${idx === currentImageIndex ? styles.activeDot : ""}`} 
-                />
-              ))}
-            </div>
-          </>
-        )}
-      </div>
-
-      <div className={styles.productInfo}>
-        <p className={styles.productCategories}>
-          {prod.brand.toUpperCase()} · {prod.category.toUpperCase()}
-        </p>
-        <h3 className={styles.productName}>{prod.name}</h3>
-        <span className={styles.productPrice}>{prod.price}</span>
-      </div>
-    </Link>
+    <button className={styles.customPrev} onClick={onClick}>
+      <FaAngleLeft />
+    </button>
   );
-}
+};
 
-function TopSales() {
-  const carouselRef = useRef<HTMLDivElement>(null);
-  const bestSellersData = allProducts.slice(0, 6); 
+const NextArrow = (props) => {
+  const { onClick } = props;
+  return (
+    <button className={styles.customNext} onClick={onClick}>
+       <FaAngleRight />
+    </button>
+  );
+};
 
-  const scrollCarousel = (direction: "left" | "right") => {
-    if (carouselRef.current) {
-      const container = carouselRef.current;
-      // Seleccionamos la primera tarjeta para medir su ancho exacto y sumar el gap de 24px (1.5rem)
-      const firstCard = container.querySelector(`.${styles.productCard}`) as HTMLElement;
-      
-      if (firstCard) {
-        const scrollAmount = firstCard.offsetWidth + 24; 
-        
-        container.scrollBy({
-          left: direction === "left" ? -scrollAmount : scrollAmount,
-          behavior: "smooth",
-        });
+function TopSales(){
+ const settings = {
+    dots: true,
+    infinite: true,
+    speed: 500,
+    slidesToShow: 4,      
+    slidesToScroll: 1,
+    arrows: true,
+    prevArrow: <PrevArrow />,
+    nextArrow: <NextArrow />,
+    responsive: [
+      {
+        breakpoint: 1024, 
+        settings: { slidesToShow: 3, slidesToScroll: 1 }
+      },
+      {
+        breakpoint: 768,  
+        settings: { slidesToShow: 2, slidesToScroll: 1 }
+      },
+      {
+        breakpoint: 480,  
+        settings: { slidesToShow: 1, slidesToScroll: 1, arrows: false }
       }
-    }
+    ]
   };
 
-  return (
-    <section className={styles.bestSellersSection}>
-      <h2 className={styles.sectionTitle}>MÁS VENDIDOS</h2>
-      <p className={styles.sectionSubtitle}>ENAMÓRATE DE NUESTROS PRODUCTOS MÁS VENDIDOS</p>
+  const miniSliderSettings = {
+    dots: true,
+    infinite: true,
+    speed: 300,
+    slidesToShow: 1,
+    slidesToScroll: 1,
+    arrows: false,
+  };
 
-      <div className={styles.carouselWrapper}>
-        <button 
-          className={`${styles.sectionArrow} ${styles.prevProd}`} 
-          onClick={() => scrollCarousel("left")} 
-          aria-label="Anterior"
-        >
-          <FaChevronLeft />
-        </button>
+  const topSalesIds = ["cat-lips","kiss-lips","blush-love","rubor-barbie","cosmos","blush-baked","rubor-eclipse","aura-blush"];
 
-        <div className={styles.productsGrid} ref={carouselRef}>
-          {bestSellersData.map((prod) => (
-            <ProductCardItem key={prod.id} prod={prod} />
-          ))}
-        </div>
-
-        <button 
-          className={`${styles.sectionArrow} ${styles.nextProd}`} 
-          onClick={() => scrollCarousel("right")} 
-          aria-label="Siguiente"
-        >
-          <FaChevronRight />
-        </button>
+  return(
+    <div className={styles.container}>
+     <div className={styles.ContainerBox}>
+      <div className={styles.titles}>
+        <h1>MÁS VENDIDOS</h1>
+        <p>ENAMÓRATE DE NUESTROS PRODUCTOS MÁS VENDIDOS</p>
       </div>
-    </section>
+
+      <Slider {...settings}>
+        {allProducts
+          .filter(d => topSalesIds.includes(d.id))
+          .map((d, index) => {
+            const imagesList = Array.isArray(d.images) ? d.images : [d.image];
+
+            return (
+              <div key={index}>
+                {/* 2. ENVOLVEMOS LA TARJETA EN UN LINK HACIA /products/:id */}
+                <Link to={`/products/${d.id}`} className={styles.cardLink}>
+                  <div className={styles.CardContainer}>
+                    
+                    <div className={styles.CardImg}>
+                      {imagesList.length > 1 ? (
+                        <Slider {...miniSliderSettings}>
+                          {imagesList.map((imgUrl, imgIndex) => (
+                            <div key={imgIndex}>
+                              <img src={imgUrl} alt={d.name} className={styles.imagenBox}/>
+                            </div>
+                          ))}
+                        </Slider>
+                      ) : (
+                        <img src={imagesList[0]} alt={d.name} className={styles.imagenBox}/>
+                      )}
+                    </div>
+
+                    <div className={styles.textContainer}>
+                      <p>{d.brand}</p>
+                      <p>{d.name}</p>
+                      <p>{d.price}</p>
+                    </div>
+
+                  </div>
+                </Link>
+              </div>
+            );
+          })}
+      </Slider>
+
+     </div>
+    </div>
   );
 }
 
