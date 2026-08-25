@@ -4,23 +4,25 @@ import ReactSlick from "react-slick";
 import "slick-carousel/slick/slick.css";
 import "slick-carousel/slick/slick-theme.css";
 import { FaAngleLeft, FaAngleRight } from "react-icons/fa";
-import { Link } from "react-router-dom"; // <--- 1. IMPORTAR LINK
+import { Link } from "react-router-dom";
 
-const Slider = ReactSlick.default || ReactSlick;
+const Slider = (ReactSlick as any).default || ReactSlick;
 
-const PrevArrow = (props) => {
-  const { onClick } = props;
+interface ArrowProps {
+  onClick?: () => void;
+}
+
+const PrevArrow = ({ onClick }: ArrowProps) => {
   return (
-    <button className={styles.customPrev} onClick={onClick}>
+    <button className={styles.customPrev} onClick={onClick} type="button">
       <FaAngleLeft />
     </button>
   );
 };
 
-const NextArrow = (props) => {
-  const { onClick } = props;
+const NextArrow = ({ onClick }: ArrowProps) => {
   return (
-    <button className={styles.customNext} onClick={onClick}>
+    <button className={styles.customNext} onClick={onClick} type="button">
        <FaAngleRight />
     </button>
   );
@@ -79,7 +81,6 @@ function TopSales(){
 
             return (
               <div key={index}>
-                {/* 2. ENVOLVEMOS LA TARJETA EN UN LINK HACIA /products/:id */}
                 <Link to={`/products/${d.id}`} className={styles.cardLink}>
                   <div className={styles.CardContainer}>
                     
