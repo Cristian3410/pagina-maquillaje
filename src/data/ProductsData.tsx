@@ -252,8 +252,8 @@ export const allProducts = [
     "price": "$9.900 COP",
     "image": "/images/Rise shine  Conquer.png",
     "images":[
+          "/images/Rise shine  Conquer 1.png",
           "/images/Rise shine  Conquer.png",
-          "/images/Rise shine  Conquer1.png",
     ],
     "description": "Levántate, brilla y conquista con Rise Shine Conquer de Kevin & Coco."
   },

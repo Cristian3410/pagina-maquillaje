@@ -103,7 +103,6 @@ function TopSales(){
                       <p>{d.name}</p>
                       <p>{d.price}</p>
                     </div>
-
                   </div>
                 </Link>
               </div>

@@ -17,12 +17,11 @@ function NavBar() {
 
       <div className={styles.mainNavContainer}>
         <div className={styles.navContent}>
-          {/* 1. Logo apuntando directamente a la raíz de public */}
+   
           <Link to="/" className={styles.logo}>
             <img src="/images/LOGO GLAM REEBEL PNG.png" alt="Logo Empresa" className={styles.imgLogo} />
           </Link>
 
-          {/* MENÚ DESKTOP - Rutas ajustadas para hacer match exacto */}
           <nav className={styles.desktopMenu}>
             <Link to="/">INICIO</Link>
             <Link to="/brand/trendy">TRENDY</Link>
@@ -52,7 +51,7 @@ function NavBar() {
         </div>
       </div>
 
-      {/* MENÚ MOBILE */}
+      
       {isOpen && (
         <div className={styles.mobileMenu}>
           <Link to="/" onClick={toggleMenu}>INICIO</Link>

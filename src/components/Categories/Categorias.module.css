@@ -15,7 +15,8 @@
   text-transform: uppercase;
 }
 
-/* Grilla de 4 columnas sin espacio entre ellas */
+
+
 .categoriesGrid {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
@@ -23,7 +24,7 @@
   width: 100%;
 }
 
-/* Tarjeta individual de categoría */
+
 .categoryCard {
  text-decoration: none;
   display: block;
@@ -37,7 +38,7 @@
   width: 100%;
   height: 450px; 
   overflow: hidden;
-  background-color: #424141; /* Previene destellos blancos de fondo */
+  background-color: #424141; 
   border-radius: 0; 
 }
 
@@ -53,7 +54,7 @@
 }
 
 .categoryCard:hover .categoryImg {
-  transform: scale(1.04); /* Zoom sutil y elegante que no deforma los bordes */
+  transform: scale(1.04); 
 }
 
 

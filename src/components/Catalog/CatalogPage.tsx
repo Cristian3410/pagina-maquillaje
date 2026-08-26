@@ -15,11 +15,10 @@ export default function Catalog(){
 
   const { brandName, categoryName } = useParams();
   
-  // Tipamos explícitamente el estado para evitar el error con objetos vacíos {}
   const [currentImageIndexes, setCurrentImageIndexes] = useState<Record<string, number>>({});
 
   const handleNextImage = (e: MouseEvent<HTMLButtonElement>, prodId: string, imagesLength: number) => {
-    e.preventDefault(); // Evita que se abra el Link del producto
+    e.preventDefault(); 
     e.stopPropagation();
     setCurrentImageIndexes(prev => {
       const currentIndex = prev[prodId] || 0;
@@ -38,6 +37,7 @@ export default function Catalog(){
     });
   };
 
+  // Lógica de filtrado mejorada
   const filtered = allProducts.filter(p => {
     if(brandName){
       const formattedBrand = p.brand.toLowerCase();
@@ -47,14 +47,15 @@ export default function Catalog(){
     if(categoryName){
       return p.category.toLowerCase().includes(categoryName.toLowerCase());
     }
-    return false;
+    // Si no hay brandName ni categoryName, retorna true para mostrar TODOS los productos
+    return true;
   });
 
   return(
     <div className={styles.container}>
       <div className={styles.titles}>
         
-        {/* Título principal: Muestra la imagen del logo si existe la marca, de lo contrario texto */}
+        {/* Título principal dinámico */}
         <h1>
           {brandName && brandLogos[brandName.toLowerCase()] ? (
             <img 
@@ -63,7 +64,7 @@ export default function Catalog(){
               className={styles.titleBrandLogo} 
             />
           ) : (
-            brandName ? ` ${brandName} ` : (categoryName ? `${categoryName}` : "CATÁLOGO")
+            brandName ? ` ${brandName} ` : (categoryName ? `${categoryName}` : "TODOS LOS PRODUCTOS")
           )}
         </h1>
 
@@ -90,7 +91,6 @@ export default function Catalog(){
                     </div>
                   </Link>
 
-                  {/* Flechas y puntos solo si hay más de una imagen */}
                   {imagesList.length > 1 && (
                     <>
                       <button 

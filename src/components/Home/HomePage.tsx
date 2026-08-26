@@ -11,8 +11,13 @@ const slidesData = [
   },
   {
     id: 2,
-    image: "/imagenprueba2.jpg", 
+    image: "/images/BANNER 1 (4).png", 
     link: "/ruby-rose",
+  },
+  {
+    id: 3,
+    image: "/images/BANNER 3 (4).png", // <--- Cambia esto por la ruta de tu tercera foto
+    link: "/catalog",            // <--- Esto enviará al usuario a la vista de todos los productos
   },
 ];
 
@@ -27,20 +32,17 @@ function HomePage() {
     setCurrentSlide((prev) => (prev === 0 ? slidesData.length - 1 : prev - 1));
   };
 
-  // Efecto para el movimiento automático cada 4 segundos (4000ms)
   useEffect(() => {
     const timer = setInterval(() => {
       nextSlide();
     }, 4000);
 
-    // Limpia el intervalo cuando el componente se desmonte o cambie
     return () => clearInterval(timer);
-  }, [currentSlide]); // Dependencia actual para reiniciar el ciclo en cada cambio manual o automático
+  }, [currentSlide]);
 
   return (
     <div 
       className={styles.carouselContainer}
-      // Opcional: Pausar el carrusel si el usuario pasa el mouse por encima
       onMouseEnter={() => {}} 
       onMouseLeave={() => {}}
     >
@@ -49,17 +51,13 @@ function HomePage() {
           key={slide.id}
           className={`${styles.slide} ${index === currentSlide ? styles.active : ""}`}
         >
-          {/* La imagen ocupa todo el contenedor directamente */}
-          <img src={slide.image} alt="Banner promocional" className={styles.productImage} />
-          
-          {/* Botón flotando dentro de la imagen */}
-          <Link to={slide.link} className={styles.buyButton}>
-            COMPRA AHORA
+          {/* Al hacer clic en esta imagen (especialmente en la 3era), redirigirá a /catalog */}
+          <Link to={slide.link}>
+            <img src={slide.image} alt="Banner promocional" className={styles.productImage} />
           </Link>
         </div>
       ))}
 
-      {/* Flechas de navegación laterales */}
       <button className={`${styles.arrow} ${styles.prev}`} onClick={prevSlide} aria-label="Anterior">
         <FaChevronLeft />
       </button>
@@ -67,7 +65,6 @@ function HomePage() {
         <FaChevronRight />
       </button>
 
-      {/* Contador inferior izquierdo estilo Canva */}
       <div className={styles.slideCounter}>
         {currentSlide + 1} / {slidesData.length}
       </div>

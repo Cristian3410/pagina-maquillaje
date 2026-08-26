@@ -28,6 +28,7 @@
 .topBarText {
   display: flex;
   align-items: center;
+  color: #ff1867;
 }
 
 .mainNavContainer {
