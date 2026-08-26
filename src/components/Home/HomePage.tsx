@@ -6,8 +6,8 @@ import styles from "./Home.module.css";
 const slidesData = [
   {
     id: 1,
-    image: "/images/BANNER (2).png", 
-    link: "/trendy",
+    image: "/images/BANNER (3).png", 
+    link: "/catalog",
   },
   {
     id: 2,
@@ -16,8 +16,8 @@ const slidesData = [
   },
   {
     id: 3,
-    image: "/images/BANNER 3 (4).png", // <--- Cambia esto por la ruta de tu tercera foto
-    link: "/catalog",            // <--- Esto enviará al usuario a la vista de todos los productos
+    image: "/images/BANNER (2).png", 
+    link: "/catalog",            
   },
 ];
 
@@ -51,7 +51,6 @@ function HomePage() {
           key={slide.id}
           className={`${styles.slide} ${index === currentSlide ? styles.active : ""}`}
         >
-          {/* Al hacer clic en esta imagen (especialmente en la 3era), redirigirá a /catalog */}
           <Link to={slide.link}>
             <img src={slide.image} alt="Banner promocional" className={styles.productImage} />
           </Link>

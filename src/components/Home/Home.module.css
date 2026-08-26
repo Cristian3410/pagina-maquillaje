@@ -5,42 +5,45 @@
   margin: 0;
   padding: 0;
   font-family: 'Poppins', sans-serif;
-  overflow: hidden; /* Necesario para que el efecto de zoom no desborde */
+  overflow: hidden;
+  /* Hacemos el banner más panorámico para que abarque todo el ancho de pantallas grandes */
+  aspect-ratio: 16 / 8.2; 
+  background-color: #000;
 }
 
 /* Configuración de las diapositivas para el efecto fade */
 .slide {
-  position: absolute; /* Las apila una sobre otra para la transición */
+  position: absolute;
   top: 0;
   left: 0;
   width: 100%;
+  height: 100%;
   opacity: 0; 
   visibility: hidden; 
-  transition: opacity 0.8s ease-in-out; /* Velocidad del desvanecimiento */
-  background-color: #000;
+  transition: opacity 0.8s ease-in-out;
   z-index: 1;
 }
 
 .slide.active {
   opacity: 1; 
   visibility: visible;
-  position: relative; /* La activa determina el tamaño del contenedor */
+  position: relative; 
   z-index: 2;
 }
 
-/* La imagen con efecto de zoom sutil */
+/* La imagen ahora cubrirá todo el ancho de los lados sin dejar espacios negros */
 .productImage {
   width: 100%;
-  height: 520px;
-  object-fit: cover;
-  object-position: center;
+  height: 100%;
+  object-fit: cover;     /* Llena todo el espacio horizontal y vertical perfectamente */
+  object-position: center; /* Mantiene el centro enfocado */
   display: block;
   transition: transform 0.8s ease-out;
-  transform: scale(1.03); /* Empieza un poco grande */
+  transform: scale(1.03);
 }
 
 .slide.active .productImage {
-  transform: scale(1); /* Termina en su tamaño real */
+  transform: scale(1);
 }
 
 /* Botón flotando dentro de la imagen */
@@ -118,8 +121,8 @@
 
 /* --- RESPONSIVO PARA MÓVILES --- */
 @media (max-width: 768px) {
-  .productImage {
-    height: 280px;
+  .carouselContainer {
+    aspect-ratio: 16 / 9; 
   }
 
   .buyButton {
