@@ -8,16 +8,22 @@ const slidesData = [
     id: 1,
     image: "/images/BANNER (3).png", 
     link: "/catalog",
+    buttonText:"Comprar ahora",
+    buttonClass:styles.buyButton,
+    
   },
   {
     id: 2,
-    image: "/images/BANNER 1 (4).png", 
+    image: "/images/BANNER 1 SIN BOTON (1).png", 
     link: "/ruby-rose",
+     buttonText:"¡DESCRUBELO YA!",
+    buttonClass:styles.buyButtonSlide2,
   },
   {
     id: 3,
     image: "/images/BANNER (2).png", 
-    link: "/catalog",            
+    link: "/catalog",  
+    buttonText:null,          
   },
 ];
 
@@ -35,7 +41,7 @@ function HomePage() {
   useEffect(() => {
     const timer = setInterval(() => {
       nextSlide();
-    }, 4000);
+    }, 9000);
 
     return () => clearInterval(timer);
   }, [currentSlide]);
@@ -51,9 +57,20 @@ function HomePage() {
           key={slide.id}
           className={`${styles.slide} ${index === currentSlide ? styles.active : ""}`}
         >
-          <Link to={slide.link}>
-            <img src={slide.image} alt="Banner promocional" className={styles.productImage} />
-          </Link>
+          {/* Si el banner tiene un botón definido, mostramos la imagen limpia y el botón flotante por encima */}
+          {slide.buttonText ? (
+            <>
+              <img src={slide.image} alt="Banner promocional" className={styles.productImage} />
+              <Link to={slide.link} className={slide.buttonClass}>
+                {slide.buttonText}
+              </Link>
+            </>
+          ) : (
+            /* Para los demás banners, toda la imagen sigue siendo el enlace */
+            <Link to={slide.link}>
+              <img src={slide.image} alt="Banner promocional" className={styles.productImage} />
+            </Link>
+          )}
         </div>
       ))}
 

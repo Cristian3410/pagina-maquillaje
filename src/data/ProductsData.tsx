@@ -514,7 +514,7 @@ export const allProducts = [
     "name":"Grip Primer Grande (Buzz Lightyear)",
     "price":"$30.000 COP",
     "image":"/images/Grip primer grande (Buzz Lightyear).png",
-     "descripcion":"La versión grande de la misión: Grip Primer de Trendy by Camila Orrego en el mismo diseño lila con Buzz Lightyear de Toy Story 5, pero en tamaño completo para que rinda mucho más."
+     "description":"La versión grande de la misión: Grip Primer de Trendy by Camila Orrego en el mismo diseño lila con Buzz Lightyear de Toy Story 5, pero en tamaño completo para que rinda mucho más."
   },
   {
     "id":"Kit Labios En Barra Princesas (Rapunzel)",
@@ -527,7 +527,7 @@ export const allProducts = [
       "/images/Kit labios en barra princesa (rapunzel).png",
          "/images/Kit labios en barra (rapunzel) 1.png"
     ],
-     "descripcion":"Labios de cuento de hadas: el Kit Labios En Barra Princesas de Trendy by Camila Orrego trae delineador y labial a juego en un empaque lila con Rapunzel, edición de la colección Disney Princesa."
+     "description":"Labios de cuento de hadas: el Kit Labios En Barra Princesas de Trendy by Camila Orrego trae delineador y labial a juego en un empaque lila con Rapunzel, edición de la colección Disney Princesa."
   },
   {
     "id":"Kit Labios Gloss Princesas",
@@ -557,7 +557,7 @@ export const allProducts = [
        "/images/Labial doble baquero (toy story) 4.png",
         "/images/Labial doble baquero (toy story) 5.png",
     ],
-     "descripcion":"Ensilla y sal por más: Labial Doble Vaquero de Trendy by Camila Orrego es un labial de doble punta inspirado en la temática vaquera de Toy Story 5, con dos ediciones coleccionables: una con Buzz Lightyear en tonos crema/espacial y otra con Jessie y su caballo Bala en amarillo cactus."
+     "description":"Ensilla y sal por más: Labial Doble Vaquero de Trendy by Camila Orrego es un labial de doble punta inspirado en la temática vaquera de Toy Story 5, con dos ediciones coleccionables: una con Buzz Lightyear en tonos crema/espacial y otra con Jessie y su caballo Bala en amarillo cactus."
   },
   {
     "id":"Paleta de Sombras Cherry (22 colores)",
@@ -624,7 +624,7 @@ export const allProducts = [
        "/images/Paleta de sombras toy story 1.png",
           "/images/Paleta de sombras toy story.png"
     ],
-     "descripcion":"Toda la película en una sola paleta: la Paleta de Sombras Toy Story de Trendy by Camila Orrego reúne 38 tonos en un empaque lila con Jessie, Woody, Buzz Lightyear y los Aliens de Toy Story 5."
+     "description":"Toda la película en una sola paleta: la Paleta de Sombras Toy Story de Trendy by Camila Orrego reúne 38 tonos en un empaque lila con Jessie, Woody, Buzz Lightyear y los Aliens de Toy Story 5."
   },
 
   {
@@ -639,7 +639,7 @@ export const allProducts = [
        "/images/Kit labios toy story marcianos 1.png",
        "/images/Kit labios toy story marcianos 2.png",
     ],
-     "descripcion":"Un arsenal completo de labios: el Kit Labios Toy Story Marcianos de Trendy by Camila Orrego trae 4 productos para labios en una cosmetiquera roja y azul con los Aliens de Toy Story, con gancho para colgar."
+     "description":"Un arsenal completo de labios: el Kit Labios Toy Story Marcianos de Trendy by Camila Orrego trae 4 productos para labios en una cosmetiquera roja y azul con los Aliens de Toy Story, con gancho para colgar."
   },
 
   {
@@ -729,7 +729,7 @@ export const allProducts = [
       "/images/Contorno rubor villanos 1.png",
        "/images/Contorno rubor villanos 2.png",
     ],
-     "descripcion":"Con el poder de las villanas de Disney: Contorno Rubor Villanos de Trendy by Camila Orrego es un dúo en polvo con contorno bronceado y rubor coral mate, en un compacto octagonal morado con la Reina Malvada y Úrsula."
+     "description":"Con el poder de las villanas de Disney: Contorno Rubor Villanos de Trendy by Camila Orrego es un dúo en polvo con contorno bronceado y rubor coral mate, en un compacto octagonal morado con la Reina Malvada y Úrsula."
   },
   {
     "id":"Trío de Iluminadores Old School",
@@ -742,7 +742,7 @@ export const allProducts = [
       "/images/Trio de iluminadores old school 1.png",
       "/images/Trio de iluminadores old school.png"
     ],
-     "descripcion":"Brillo con estilo callejero: el Trío de Iluminadores Old School de Kevin & Coco viene en un compacto rosa con 3 tonos — champagne, dorado y bronce — en una caja grafiti con lata de spray y alas."
+     "description":"Brillo con estilo callejero: el Trío de Iluminadores Old School de Kevin & Coco viene en un compacto rosa con 3 tonos — champagne, dorado y bronce — en una caja grafiti con lata de spray y alas."
   },
   {
     "id":"Toallas Desmaquillantes Pool Party (Pequeña)",
@@ -764,7 +764,7 @@ export const allProducts = [
     "name":"Toallas Desmaquillantes Pool Party (Grande)",
     "price":"$14.000 COP",
     "image":"/images/toallas desmaquillantes pool party (grandes)1.png",
-     "descripcion":"Desmaquillantes Pool Party de Trendy by Camila Orrego en el mismo empaque verde menta con motivo de piscina, pero en presentación grande con más toallas."
+     "description":"Desmaquillantes Pool Party de Trendy by Camila Orrego en el mismo empaque verde menta con motivo de piscina, pero en presentación grande con más toallas."
   },
   {
     "id":"Skin Case Aceite Desmaquillante",

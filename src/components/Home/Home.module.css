@@ -6,9 +6,8 @@
   padding: 0;
   font-family: 'Poppins', sans-serif;
   overflow: hidden;
-  /* Hacemos el banner más panorámico para que abarque todo el ancho de pantallas grandes */
   aspect-ratio: 16 / 8.2; 
-  background-color: #000;
+  background-color: #ffffff;
 }
 
 /* Configuración de las diapositivas para el efecto fade */
@@ -46,7 +45,7 @@
   transform: scale(1);
 }
 
-/* Botón flotando dentro de la imagen */
+
 .buyButton {
   position: absolute;
   bottom: 12%;
@@ -65,6 +64,39 @@
   white-space: nowrap;
   z-index: 5;
 }
+
+
+.buyButtonSlide2 {
+  position: absolute;
+  bottom: 12%;                /* Altura perfecta como en tu captura */
+  left: 70%;                  /* Centrado en la zona derecha del banner */
+  transform: translateX(-50%); 
+  background-color: #ff1867; 
+  color: #ffffff;
+  border: 1.5px solid #ff1867;
+  
+  /* Usamos un padding moderado arriba/abajo y ancho fluido */
+  padding: 0.9rem 1.5rem;     
+  width: 42%;                 /* Ocupará exactamente el 42% del ancho del banner de forma responsiva */
+  
+  border-radius: 50px;       
+  font-size: 2rem;          /* Texto grande y legible */
+  font-weight: 1000;
+  text-decoration: none;
+  letter-spacing: 0.1em;
+  text-align: center;         /* Asegura que el texto quede centrado */
+  box-shadow: 0 4px 15px rgba(255, 24, 103, 0.4);
+  transition: all 0.3s ease;
+  white-space: nowrap;       
+  z-index: 5;
+}
+
+.buyButtonSlide2:hover {
+  background-color: #e01257;
+  transform: translateX(-50%) translateY(-3px);
+  box-shadow: 0 6px 20px rgba(255, 24, 103, 0.6);
+}
+
 
 .buyButton:hover {
   background-color: #ffffff;
@@ -118,6 +150,28 @@
   letter-spacing: 0.05em;
   backdrop-filter: blur(4px);
 }
+
+
+.buyButton {
+  position: absolute;
+  bottom: 15%;
+  left: 8%;
+  background-color: #fed6d7;
+  color: #ff1867;
+  border: 1.5px solid #ff1867;
+  padding: 0.75rem 2.2rem;
+  border-radius: 50px;
+  font-size: 0.95rem;
+  font-weight: 700;
+  text-decoration: none;
+  letter-spacing: 0.1em;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+  transition: all 0.3s ease;
+  white-space: nowrap;
+  z-index: 5;
+}
+
+
 
 /* --- RESPONSIVO PARA MÓVILES --- */
 @media (max-width: 768px) {

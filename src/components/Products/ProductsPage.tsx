@@ -4,19 +4,19 @@ import { FaChevronLeft, FaShoppingCart, FaTruck, FaShieldAlt } from "react-icons
 import styles from "./Products.module.css"; 
 
 import { allProducts } from "../../data/ProductsData.tsx"; 
+import { useCart } from "../../contexts/CartContext";
 
 function Products() {
   const { id } = useParams(); 
   const [quantity, setQuantity] = useState(1);
   
   const product = allProducts.find((p) => p.id === id);
+  const { addToCart } = useCart();
 
-  // Preparamos el array de imágenes (si existe 'images' lo usa, sino usa la 'image' principal)
   const imageList: string[] = product && product.images && product.images.length > 0 
     ? product.images 
     : product ? [product.image] : [];
 
-  // Estado para la imagen seleccionada actualmente en la vista de detalles
   const [selectedImage, setSelectedImage] = useState(0);
 
   if (!product) {
@@ -28,18 +28,27 @@ function Products() {
     );
   }
 
+  // AQUÍ ESTÁ LA SOLUCIÓN: Añadimos el producto con la cantidad seleccionada
   const handleAddToCart = () => {
-    alert(`¡Se han añadido ${quantity} unidad(es) de "${product.name}" al carrito!`);
+    // Si tu addToCart acepta recibir la cantidad directamente:
+    addToCart({
+      id: product.id,
+      name: product.name,
+      price: product.price,
+      image: imageList[0] || product.image,
+      quantity: quantity // <-- Mandamos la cantidad que eligió el usuario
+    });
+
   };
 
   return (
     <div className={styles.detailContainer}>
-      <Link to="/" className={styles.backButton}>
+      <Link to="/catalog" className={styles.backButton}>
         <FaChevronLeft /> Volver a la tienda
       </Link>
 
       <div className={styles.detailGrid}>
-        {/* Sección de Imágenes (Principal + Miniaturas) */}
+        {/* Sección de Imágenes */}
         <div className={styles.galleryContainer}>
           <div className={styles.imageSection}>
             <img 
@@ -63,7 +72,6 @@ function Products() {
             </div>
           )}
         </div>
-
 
         <div className={styles.infoSection}>
           <span className={styles.productCategory}>

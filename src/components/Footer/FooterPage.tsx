@@ -30,7 +30,6 @@ function Footer() {
           <p className={styles.footerText}>de 9:00 am a 10:00 pm</p>
         </div>
 
-        {/* Columna 3: Conócenos */}
         <div className={styles.footerColumn}>
           <h3 className={styles.footerTitle}>CONÓCENOS</h3>
           <Link to="/quienes-somos" className={styles.footerLink}>Quienes somos</Link>
